@@ -9,6 +9,7 @@ from ._errors import (
     ClientConfigurationError,
     DataModelStoreError,
     FileValidationError,
+    HarmonizationInputError,
     HarmonizationJobError,
     MappingDiscoveryError,
     MappingValidationError,
@@ -26,6 +27,7 @@ from ._models import (
     DataModelVersion,
     Harmonization,
     HarmonizationResult,
+    HarmonizedValuesResult,
     ManifestPayload,
 )
 from ._tabular import (
@@ -54,6 +56,7 @@ __all__ = [
     "DataModelVersion",
     "CDE",
     "HarmonizationResult",
+    "HarmonizedValuesResult",
     # Manifest wire shapes
     "AlternativeEntry",
     "ColumnKeyedManifestPayload",
@@ -79,6 +82,7 @@ __all__ = [
     "ClientConfigurationError",
     "DataModelStoreError",
     "FileValidationError",
+    "HarmonizationInputError",
     "HarmonizationJobError",
     "MappingDiscoveryError",
     "MappingValidationError",

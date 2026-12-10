@@ -141,6 +141,14 @@ class OperationContext:
 
 
 @dataclass(frozen=True)
+class HarmonizedValuesResult:
+    """In-memory harmonization output in the same order as the submitted values."""
+
+    values: tuple[str, ...]
+    job_id: str
+
+
+@dataclass(frozen=True)
 class HarmonizationResult:
     """Communicate harmonization outcome in a consistent shape."""
 

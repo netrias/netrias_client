@@ -15,7 +15,7 @@ import httpx
 
 from ._adapter import MANIFEST_COLUMN_MAPPINGS_KEY, normalize_manifest_mapping
 from ._config import API_KEY_HEADER
-from ._models import ColumnSamples
+from ._models import CDE, ColumnMappingRecord, ColumnSamples
 from ._tabular import read_tabular
 
 SCHEMA_VERSION: Final[str] = "1.0"
@@ -36,20 +36,66 @@ def build_harmonize_payload(
     validated_external_version_number = _validate_external_version_number(external_version_number)
     dataset = read_tabular(source_path, sheet_name=sheet_name)
 
-    envelope: dict[str, object] = {
-        "schemaVersion": SCHEMA_VERSION,
-        "data_commons_key": data_commons_key,
-        "external_version_number": validated_external_version_number,
-        "use_cache": use_cache,
-        "document": {
+    return _encode_harmonize_payload(
+        data_commons_key=data_commons_key,
+        external_version_number=validated_external_version_number,
+        use_cache=use_cache,
+        document={
             "name": source_path.name,
             "sheetName": dataset.sheet_name,
             "header": dataset.headers,
             "rows": dataset.rows,
         },
-    }
+        column_mappings=normalize_manifest_mapping(manifest, column_count=len(dataset.columns)),
+    )
 
-    column_mappings = normalize_manifest_mapping(manifest, column_count=len(dataset.columns))
+
+def build_harmonize_values_payload(
+    values: tuple[str, ...],
+    target_cde: CDE,
+    target_schema: str,
+    external_version_number: str,
+    use_cache: bool,
+) -> bytes:
+    """Encode strings as a one-column document for an existing harmonization job."""
+
+    column_name = "value"
+    return _encode_harmonize_payload(
+        data_commons_key=target_schema,
+        external_version_number=_validate_external_version_number(external_version_number),
+        use_cache=use_cache,
+        document={
+            "name": "values.csv",
+            "sheetName": None,
+            "header": [column_name],
+            "rows": [[value] for value in values],
+        },
+        column_mappings=[
+            {
+                "column_name": column_name,
+                "cde_key": target_cde.cde_key,
+                "cde_id": target_cde.cde_id,
+                "harmonization": "harmonizable",
+                "alternatives": [],
+            }
+        ],
+    )
+
+
+def _encode_harmonize_payload(
+    data_commons_key: str,
+    external_version_number: str,
+    use_cache: bool,
+    document: dict[str, object],
+    column_mappings: list[ColumnMappingRecord | None],
+) -> bytes:
+    envelope: dict[str, object] = {
+        "schemaVersion": SCHEMA_VERSION,
+        "data_commons_key": data_commons_key,
+        "external_version_number": external_version_number,
+        "use_cache": use_cache,
+        "document": document,
+    }
     if column_mappings:
         envelope[MANIFEST_COLUMN_MAPPINGS_KEY] = column_mappings
 
