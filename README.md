@@ -661,6 +661,44 @@ Returns a `HarmonizationResult`:
 | `mapping_id` | `str \| None` | Internal mapping identifier, if available. |
 | `manifest_path` | `Path \| None` | Path to the downloaded manifest parquet file, if available. |
 
+### `harmonize_values(...)`
+
+Pass one string or a non-empty sequence of strings to harmonize against one target Common Data Element (CDE).
+Use a CDE from the same schema and external model version you pass to harmonization.
+
+```python
+schema = "gc"
+version = "11.0.4"
+cde_key = "tissue_or_organ_of_origin"
+cde = next(cde for cde in client.list_cdes(schema, version, query=cde_key) if cde.cde_key == cde_key)
+
+single = client.harmonize_values(
+    "lung",
+    target_cde=cde,
+    target_schema=schema,
+    external_version_number=version,
+)
+batch = client.harmonize_values(
+    ["lung", "kidney", "lung"],
+    target_cde=cde,
+    target_schema=schema,
+    external_version_number=version,
+)
+
+print(single.values)
+print(batch.values, batch.job_id)
+```
+
+`harmonize_values_async(...)` takes the same arguments and can be awaited. Both methods return a
+`HarmonizedValuesResult` with `values` (a tuple in input order, including duplicate positions) and
+`job_id`. The SDK keeps inputs and results in memory. The service handles unmatched values the
+same way it does for file harmonization. `use_cache` defaults to `True`.
+
+The configured service's inline request limits apply to each batch. Invalid input raises
+`HarmonizationInputError`. A failed job or an unusable result raises `HarmonizationJobError`.
+Connection failures raise `NetriasAPIUnavailable`.
+
+
 ---
 
 ## Data Model Store Methods
@@ -820,7 +858,8 @@ except NetriasClientError as e:
 | `MappingValidationError` | Manifest validation failed. |
 | `OutputLocationError` | Cannot write to the output path. |
 | `NetriasAPIUnavailable` | Network error, timeout, or server error. |
-| `HarmonizationJobError` | Harmonization job failed or timed out. |
+| `HarmonizationInputError` | Direct harmonization input is invalid. |
+| `HarmonizationJobError` | Harmonization job failed, timed out, or returned an unusable result. |
 | `DataModelStoreError` | Data Model Store API returned a client error. |
 
 ---

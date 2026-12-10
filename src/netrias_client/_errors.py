@@ -37,8 +37,12 @@ class DataModelStoreError(NetriasClientError):
     """Raised when the Data Model Store API returns an error."""
 
 
+class HarmonizationInputError(NetriasClientError):
+    """Raised when direct harmonization input cannot be submitted."""
+
+
 class HarmonizationJobError(NetriasClientError):
-    """Raised when the harmonization job fails or times out."""
+    """Raised when a harmonization job or its result cannot be completed."""
 
 
 class AsyncDiscoveryError(NetriasClientError):

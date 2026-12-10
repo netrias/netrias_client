@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import logging
 import threading
-from collections.abc import Mapping
+from collections.abc import Mapping, Sequence
 from dataclasses import replace
 from pathlib import Path
 from uuid import uuid4
@@ -15,6 +15,7 @@ from uuid import uuid4
 from ._async_utils import run_sync
 from ._config import Environment, build_settings
 from ._core import harmonize_async as _harmonize_async
+from ._core import harmonize_values_async as _harmonize_values_async
 from ._data_model_store import (
     get_pv_set_async as _get_pv_set_async,
     list_cdes_async as _list_cdes_async,
@@ -27,6 +28,7 @@ from ._models import (
     ColumnKeyedManifestPayload,
     DataModel,
     HarmonizationResult,
+    HarmonizedValuesResult,
     OperationContext,
     Settings,
 )
@@ -239,6 +241,47 @@ class NetriasClient:
                 output_path=output_path,
                 manifest_output_path=manifest_output_path,
                 sheet_name=sheet_name,
+                use_cache=use_cache,
+            )
+        )
+
+    async def harmonize_values_async(
+        self,
+        values: str | Sequence[str],
+        target_cde: CDE,
+        target_schema: str,
+        external_version_number: str,
+        use_cache: bool = True,
+    ) -> HarmonizedValuesResult:
+        """Harmonize values for one CDE and return the results in input order."""
+
+        ctx = self._snapshot_context()
+        return await _harmonize_values_async(
+            settings=ctx.settings,
+            values=values,
+            target_cde=target_cde,
+            target_schema=target_schema,
+            external_version_number=external_version_number,
+            use_cache=use_cache,
+            logger=ctx.logger,
+        )
+
+    def harmonize_values(
+        self,
+        values: str | Sequence[str],
+        target_cde: CDE,
+        target_schema: str,
+        external_version_number: str,
+        use_cache: bool = True,
+    ) -> HarmonizedValuesResult:
+        """Synchronously harmonize one string or a batch for one CDE."""
+
+        return run_sync(
+            self.harmonize_values_async(
+                values=values,
+                target_cde=target_cde,
+                target_schema=target_schema,
+                external_version_number=external_version_number,
                 use_cache=use_cache,
             )
         )
