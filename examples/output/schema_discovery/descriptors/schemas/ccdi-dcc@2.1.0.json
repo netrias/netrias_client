@@ -1,0 +1,50 @@
+{
+  "contents": {
+    "levels": [
+      "Study and program",
+      "Study design and enrollment",
+      "Participant and demographics",
+      "Family history and exposures",
+      "Diagnosis, staging and pathology",
+      "Treatment",
+      "Clinical assessments and follow-up",
+      "Outcomes and response",
+      "Clinical laboratory and molecular test results",
+      "Biospecimens",
+      "Model systems",
+      "Data files and measurement results",
+      "Data management records"
+    ],
+    "data_types": [
+      "Sequencing reads and libraries",
+      "Variants and mutations",
+      "Copy number and cytogenomics",
+      "Epigenomics",
+      "Pathology and microscopy imaging",
+      "Radiology imaging",
+      "Clinical and biospecimen documents",
+      "Generic file records"
+    ]
+  },
+  "distinctive_concepts": [
+    "medical_history:age_at_event (subject age at event)",
+    "medical_history:medical_event_result (clinical test/procedure result value)",
+    "medical_history:medical_history_condition_event (named medical condition/event)",
+    "genetic_analysis:alteration_category (germline/somatic/somatic mosaic/etc.)",
+    "genetic_analysis:alteration_description (textual description of genetic alteration)",
+    "genetic_analysis:alteration_location_role (role of alteration location, e.g., Breakend 1)",
+    "genetic_analysis:alteration_region (gene region, e.g., Exonic, Enhancer)",
+    "genetic_analysis:analysis_type/method (type and method of genetic analysis)",
+    "genetic_analysis:external_references (external identifiers for genetic alterations)",
+    "treatment_radiation:beam_radiation_type (external beam radiation modality)",
+    "treatment_radiation:radiation_therapy_type (text term for radiation therapy kind)",
+    "treatment_radiation:fraction_radiation_dose (actual received radiation dose per fraction)",
+    "cell_line:cell_line_passage_number (cell culture passage number)",
+    "cell_line:guid (global unique identifier shared across nodes)",
+    "treatment_chemotherapy:chemotherapy_agent (named chemotherapy agent)",
+    "treatment_chemotherapy:chemotherapy_class/subclass (agent class and subclass)",
+    "study_status:number_of_files / release_status / study_repository_released / study_repository_start (repository release and file count metadata)",
+    "diagnosis:submitted_diagnosis_category / tumor_spatial_extent (submitted diagnosis term and spatial extent)"
+  ],
+  "summary": "Core entity nodes include study-level metadata, participants, biospecimens (samples), model systems (cell_line, pdx), diagnostic and treatment records, and a set of file nodes for sequencing, cytogenomics, methylation, pathology, radiology and generic files. The model covers biomedical assay domains such as sequencing reads, variant/mutation calls, copy-number/cytogenomics, epigenomics, pathology and radiology imaging, and clinical/laboratory results. This is a general-purpose study and file repository model (includes consent groups, repository release metadata, cross-references/guid identifiers and file-level records) rather than a specialized single-cell, non-human, or proteomics-only paradigm."
+}

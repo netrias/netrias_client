@@ -1,0 +1,209 @@
+{
+  "contents": {
+    "levels": [
+      {
+        "category": "Participant and demographics",
+        "evidence_columns": [
+          "case_id",
+          "age",
+          "sex",
+          "race",
+          "participant_country",
+          "bmi"
+        ]
+      },
+      {
+        "category": "Diagnosis, staging and pathology",
+        "evidence_columns": [
+          "tumor_included_for_the_study",
+          "normal_included_for_the_study",
+          "histology_diagnosis",
+          "tumor_site",
+          "tumor_focality",
+          "tumor_size_cm",
+          "tumor_necrosis",
+          "lymph_vascular_invasion",
+          "perineural_invasion",
+          "number_of_lymph_nodes_examined",
+          "number_of_lymph_nodes_positive_for_tumor",
+          "pathologic_staging_regional_lymph_nodes_pn",
+          "pathologic_staging_primary_tumor_pt",
+          "pathologic_staging_distant_metastasis_pm",
+          "clinical_staging_distant_metastasis_cm",
+          "residual_tumor",
+          "tumor_stage_pathological",
+          "additional_pathologic_findings",
+          "Neoplastic_cellularity",
+          "Acinar_fraction",
+          "Islet_fraction",
+          "Stromal_fraction",
+          "Non_neoplastic_duct",
+          "Fat_fraction",
+          "Inflammation_fraction",
+          "Muscle_fraction"
+        ]
+      },
+      {
+        "category": "Family history and exposures",
+        "evidence_columns": [
+          "alcohol_consumption",
+          "tobacco_smoking_history"
+        ]
+      },
+      {
+        "category": "Clinical assessments and follow-up",
+        "evidence_columns": [
+          "medical_condition",
+          "follow_up_days",
+          "is_this_patient_lost_to_follow_up"
+        ]
+      },
+      {
+        "category": "Outcomes and response",
+        "evidence_columns": [
+          "vital_status",
+          "cause_of_death"
+        ]
+      }
+    ],
+    "data_types": [
+      {
+        "category": "Pathology and microscopy imaging",
+        "evidence_columns": [
+          "Neoplastic_cellularity",
+          "Acinar_fraction",
+          "Islet_fraction",
+          "Stromal_fraction",
+          "Non_neoplastic_duct",
+          "Fat_fraction",
+          "Inflammation_fraction",
+          "Muscle_fraction"
+        ]
+      }
+    ]
+  },
+  "other": [],
+  "specific_concepts": [
+    {
+      "concept": "C3L-00102 (case identifier series)",
+      "evidence_columns": [
+        "case_id"
+      ]
+    },
+    {
+      "concept": "PDAC (histologic diagnosis)",
+      "evidence_columns": [
+        "histology_diagnosis"
+      ]
+    },
+    {
+      "concept": "Adenosquamous carcinoma (histologic diagnosis)",
+      "evidence_columns": [
+        "histology_diagnosis"
+      ]
+    },
+    {
+      "concept": "pT3 (pathologic primary tumor category)",
+      "evidence_columns": [
+        "pathologic_staging_primary_tumor_pt"
+      ]
+    },
+    {
+      "concept": "pN1 (pathologic regional lymph nodes)",
+      "evidence_columns": [
+        "pathologic_staging_regional_lymph_nodes_pn"
+      ]
+    },
+    {
+      "concept": "pM0 (pathologic distant metastasis)",
+      "evidence_columns": [
+        "pathologic_staging_distant_metastasis_pm"
+      ]
+    },
+    {
+      "concept": "cM1 (clinical distant metastasis)",
+      "evidence_columns": [
+        "clinical_staging_distant_metastasis_cm"
+      ]
+    },
+    {
+      "concept": "R0:  No residual tumor (residual tumor status)",
+      "evidence_columns": [
+        "residual_tumor"
+      ]
+    },
+    {
+      "concept": "Stage IIB (pathological stage grouping)",
+      "evidence_columns": [
+        "tumor_stage_pathological"
+      ]
+    },
+    {
+      "concept": "PanIN-3 (Pancreatic intraepithelial neoplasia, highest grade)",
+      "evidence_columns": [
+        "additional_pathologic_findings"
+      ]
+    },
+    {
+      "concept": "Neoplastic cellularity percentage (tissue composition)",
+      "evidence_columns": [
+        "Neoplastic_cellularity"
+      ]
+    },
+    {
+      "concept": "Stromal fraction percentage (tissue composition)",
+      "evidence_columns": [
+        "Stromal_fraction"
+      ]
+    },
+    {
+      "concept": "Tumor size in cm (tumor_size_cm)",
+      "evidence_columns": [
+        "tumor_size_cm"
+      ]
+    },
+    {
+      "concept": "Tumor site: head/body/tail (anatomic tumor site)",
+      "evidence_columns": [
+        "tumor_site"
+      ]
+    },
+    {
+      "concept": "Tumor focality: Unifocal/Multifocal",
+      "evidence_columns": [
+        "tumor_focality"
+      ]
+    },
+    {
+      "concept": "BMI (body mass index, kg/m2)",
+      "evidence_columns": [
+        "bmi"
+      ]
+    },
+    {
+      "concept": "Alcohol consumption categories (lifetime/current)",
+      "evidence_columns": [
+        "alcohol_consumption"
+      ]
+    },
+    {
+      "concept": "Tobacco smoking history categories (never/current/former)",
+      "evidence_columns": [
+        "tobacco_smoking_history"
+      ]
+    },
+    {
+      "concept": "Follow-up time in days (survival/follow-up)",
+      "evidence_columns": [
+        "follow_up_days"
+      ]
+    },
+    {
+      "concept": "Vital status: Deceased/Living (outcome)",
+      "evidence_columns": [
+        "vital_status"
+      ]
+    }
+  ],
+  "summary": "Records are per-participant (one row per case identifier) containing demographic, exposure, pathology and follow-up fields. The file covers participant demographics, tumor diagnosis and pathological staging, tissue composition metrics (pathology fractions), exposures and clinical follow-up/outcomes. This appears to be a general study/repository specimen and clinical metadata table rather than a clinical trial or model-system specific manifest."
+}

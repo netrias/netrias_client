@@ -1,0 +1,15 @@
+{
+  "contents": {
+    "levels": [
+      "Study and program",
+      "Participant and demographics",
+      "Biospecimens",
+      "Data files and measurement results"
+    ],
+    "data_types": [
+      "Generic file records"
+    ]
+  },
+  "distinctive_concepts": [],
+  "summary": "Core entity nodes are program, project, study, case, demographic, specimen (and specimen subtypes aliquot, analyte, portion, slide) and file. The model covers study/program metadata, participant demographics, biospecimens, and generic file records (measurement/results files). It targets a general-purpose study and file repository rather than a specialized interventional, spatial/single-cell, proteomics, or non-human-subjects paradigm."
+}

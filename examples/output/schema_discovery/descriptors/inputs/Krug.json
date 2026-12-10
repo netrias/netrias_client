@@ -1,0 +1,275 @@
+{
+  "contents": {
+    "levels": [
+      {
+        "category": "Biospecimens",
+        "evidence_columns": [
+          "Sample.ID",
+          "Sample.IDs",
+          "Ischemia.Time.in.Minutes"
+        ]
+      },
+      {
+        "category": "Assay and experiment metadata",
+        "evidence_columns": [
+          "TMT.Plex",
+          "TMT.Channel"
+        ]
+      },
+      {
+        "category": "Diagnosis, staging and pathology",
+        "evidence_columns": [
+          "Tumor.Stage",
+          "CD3.TILS.Status",
+          "CD3.TILS.Counts"
+        ]
+      },
+      {
+        "category": "Clinical laboratory and molecular test results",
+        "evidence_columns": [
+          "PAM50",
+          "NMF.Cluster",
+          "NMF.Cluster.Membership.Score",
+          "ER.Updated.Clinical.Status",
+          "PR.Clinical.Status",
+          "ERBB2.Updated.Clinical.Status",
+          "TNBC.Updated.Clinical.Status",
+          "ERBB2.Proteogenomic.Status",
+          "TOP2A.Proteogenomic.Status",
+          "ERBB2.Gene.Amplified",
+          "TOP2A.Gene.Amplified",
+          "ESTIMATE.TumorPurity",
+          "CIBERSORT.Absolute.Score",
+          "ESTIMATE.Immune.Score",
+          "xCell.Immune.Score",
+          "ESTIMATE.Stromal.Score",
+          "xCell.Stromal.Score",
+          "Number.of.non.synonymous.Mutations",
+          "APOBEC.Signature",
+          "Chromosome.INstability.index.CIN.",
+          "Stemness.Score",
+          "TP53.Mutation.Type",
+          "PIK3CA.Mutation.Type",
+          "PTEN.Mutation.Type",
+          "MAP3K1.Mutation.Type",
+          "AKT1.Mutation.Type",
+          "GATA3.Mutation.Type",
+          "CBFB.Mutation.Type",
+          "KMT2C.Mutation.Type",
+          "SF3B1.Mutation.Type",
+          "ARID1A.Mutation.Type",
+          "MLLT4.Mutation.Type",
+          "TP53.Mutation.Status",
+          "PIK3CA.Mutation.Status",
+          "PTEN.Mutation.Status",
+          "MAP3K1.Mutation.Status",
+          "AKT1.Mutation.Status",
+          "GATA3.Mutation.Status",
+          "CBFB.Mutation.Status",
+          "KMT2C.Mutation.Status",
+          "SF3B1.Mutation.Status",
+          "ARID1A.Mutation.Status",
+          "MLLT4.Mutation.Status"
+        ]
+      },
+      {
+        "category": "Participant and demographics",
+        "evidence_columns": [
+          "Age.in.Month",
+          "Gender",
+          "Ethnicity"
+        ]
+      }
+    ],
+    "data_types": [
+      {
+        "category": "Proteomics",
+        "evidence_columns": [
+          "TMT.Plex",
+          "TMT.Channel",
+          "ERBB2.Proteogenomic.Status",
+          "TOP2A.Proteogenomic.Status"
+        ]
+      },
+      {
+        "category": "Transcriptomics",
+        "evidence_columns": [
+          "PAM50",
+          "NMF.Cluster",
+          "NMF.Cluster.Membership.Score",
+          "ESTIMATE.TumorPurity",
+          "CIBERSORT.Absolute.Score",
+          "ESTIMATE.Immune.Score",
+          "xCell.Immune.Score",
+          "ESTIMATE.Stromal.Score",
+          "xCell.Stromal.Score",
+          "Stemness.Score"
+        ]
+      },
+      {
+        "category": "Copy number and cytogenomics",
+        "evidence_columns": [
+          "ERBB2.Gene.Amplified",
+          "TOP2A.Gene.Amplified",
+          "Chromosome.INstability.index.CIN."
+        ]
+      },
+      {
+        "category": "Variants and mutations",
+        "evidence_columns": [
+          "Number.of.non.synonymous.Mutations",
+          "APOBEC.Signature",
+          "TP53.Mutation.Type",
+          "PIK3CA.Mutation.Type",
+          "PTEN.Mutation.Type",
+          "MAP3K1.Mutation.Type",
+          "AKT1.Mutation.Type",
+          "GATA3.Mutation.Type",
+          "CBFB.Mutation.Type",
+          "KMT2C.Mutation.Type",
+          "SF3B1.Mutation.Type",
+          "ARID1A.Mutation.Type",
+          "MLLT4.Mutation.Type",
+          "TP53.Mutation.Status",
+          "PIK3CA.Mutation.Status",
+          "PTEN.Mutation.Status",
+          "MAP3K1.Mutation.Status",
+          "AKT1.Mutation.Status",
+          "GATA3.Mutation.Status",
+          "CBFB.Mutation.Status",
+          "KMT2C.Mutation.Status",
+          "SF3B1.Mutation.Status",
+          "ARID1A.Mutation.Status",
+          "MLLT4.Mutation.Status"
+        ]
+      }
+    ]
+  },
+  "other": [],
+  "specific_concepts": [
+    {
+      "concept": "TMT.Plex",
+      "evidence_columns": [
+        "TMT.Plex"
+      ]
+    },
+    {
+      "concept": "TMT.Channel",
+      "evidence_columns": [
+        "TMT.Channel"
+      ]
+    },
+    {
+      "concept": "Sample identifier (CPT000814, X01BR001, etc.)",
+      "evidence_columns": [
+        "Sample.ID"
+      ]
+    },
+    {
+      "concept": "Ischemia time in minutes",
+      "evidence_columns": [
+        "Ischemia.Time.in.Minutes"
+      ]
+    },
+    {
+      "concept": "Tumor stage (Stage IIA, IIIA, IIB, IA)",
+      "evidence_columns": [
+        "Tumor.Stage"
+      ]
+    },
+    {
+      "concept": "PAM50 molecular subtype",
+      "evidence_columns": [
+        "PAM50"
+      ]
+    },
+    {
+      "concept": "NMF cluster and membership score",
+      "evidence_columns": [
+        "NMF.Cluster",
+        "NMF.Cluster.Membership.Score"
+      ]
+    },
+    {
+      "concept": "ER updated clinical status",
+      "evidence_columns": [
+        "ER.Updated.Clinical.Status"
+      ]
+    },
+    {
+      "concept": "ERBB2 gene amplified (0/1)",
+      "evidence_columns": [
+        "ERBB2.Gene.Amplified"
+      ]
+    },
+    {
+      "concept": "ERBB2 proteogenomic status",
+      "evidence_columns": [
+        "ERBB2.Proteogenomic.Status"
+      ]
+    },
+    {
+      "concept": "ESTIMATE TumorPurity score",
+      "evidence_columns": [
+        "ESTIMATE.TumorPurity"
+      ]
+    },
+    {
+      "concept": "CIBERSORT absolute score",
+      "evidence_columns": [
+        "CIBERSORT.Absolute.Score"
+      ]
+    },
+    {
+      "concept": "xCell immune and stromal scores",
+      "evidence_columns": [
+        "xCell.Immune.Score",
+        "xCell.Stromal.Score"
+      ]
+    },
+    {
+      "concept": "CD3 TILS status and counts",
+      "evidence_columns": [
+        "CD3.TILS.Status",
+        "CD3.TILS.Counts"
+      ]
+    },
+    {
+      "concept": "Number of non-synonymous mutations",
+      "evidence_columns": [
+        "Number.of.non.synonymous.Mutations"
+      ]
+    },
+    {
+      "concept": "APOBEC mutational signature (Y/N)",
+      "evidence_columns": [
+        "APOBEC.Signature"
+      ]
+    },
+    {
+      "concept": "Chromosome Instability index (CIN)",
+      "evidence_columns": [
+        "Chromosome.INstability.index.CIN."
+      ]
+    },
+    {
+      "concept": "Stemness.Score",
+      "evidence_columns": [
+        "Stemness.Score"
+      ]
+    },
+    {
+      "concept": "Mutation type annotations (e.g., Missense_Mutation, Frame_Shift_Del)",
+      "evidence_columns": [
+        "TP53.Mutation.Type"
+      ]
+    },
+    {
+      "concept": "Binary mutation status (0/1) for cancer genes",
+      "evidence_columns": [
+        "TP53.Mutation.Status"
+      ]
+    }
+  ],
+  "summary": "This file is a per-biospecimen (sample-level) table linking sample identifiers to clinical, molecular, and assay metadata. It contains participant demographics, tumor diagnosis/stage and pathology assessments, molecular test results (mutations, copy-number calls, expression-derived deconvolution scores and subtype labels), and proteomics assay metadata. The content corresponds to a study-level molecular characterization dataset (not a clinical trial manifest or non-human model)."
+}

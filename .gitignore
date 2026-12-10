@@ -211,3 +211,6 @@ __marimo__/
 
 # Agent orchestrator context
 .context/
+
+# macOS Finder metadata
+.DS_Store

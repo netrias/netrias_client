@@ -1,0 +1,27 @@
+Rank data models S1..S{schema_count} by how well their supplied descriptions fit the file. Labels and input order carry no meaning. Use ONLY the supplied descriptions; do not use external knowledge of named models or repositories.
+
+COMPARISON RULES
+- Prioritize genuinely specific biomedical, assay, and repository concept matches. A shared broad topic does not establish the same concept; preserve node/domain qualifiers.
+- Schema concepts derive from uniquely named properties. Shared standard concepts can be absent from that list even when covered by the schema's contents and summary. Do not treat an absent listed concept as proof that the schema lacks it.
+- Consider coverage of the file's data types and levels. Missing file coverage counts against a schema; extra schema coverage is not a penalty because the file may be a subset of a submission.
+- Compare record grain and scope. Prefer a compatible general-purpose model over a specialized model when the file supplies no evidence of that specialization.
+- Consider unclassified file content only when supported by a schema's concepts or summary.
+
+RANK AND CONFIDENCE
+- Assign each model a distinct rank from 1 (best fit) to {schema_count} (least suitable). Include every rank exactly once.
+- Confidence is your assessment of the strength of evidence that the schema fits this file, from 0 (no supported fit) to 1 (extremely strong fit). It is not a calibrated probability. Assess every model independently; scores need not sum to 1. Even the best-ranked model can have low confidence when all candidates fit poorly.
+- Return ONLY rank and confidence for each model. Do not return reasons, fit tiers, concept-match lists, scope ranks, or data-type calculations.
+
+FILE
+{file_description}
+
+DATA MODELS
+{schema_descriptions}
+
+OUTPUT (JSON only; one required key per model)
+{
+  "assessments": {
+    "S1": {"rank": 1, "confidence": 0.8}
+  }
+}
+Include all labels S1 through S{schema_count}, each exactly once. The example shows one entry only; ranks and confidence are examples, not suggested answers. Never use input order to determine ranks.

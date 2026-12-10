@@ -1,0 +1,226 @@
+{
+  "contents": {
+    "levels": [
+      {
+        "category": "Participant and demographics",
+        "evidence_columns": [
+          "case_id",
+          "age",
+          "gender",
+          "country"
+        ]
+      },
+      {
+        "category": "Family history and exposures",
+        "evidence_columns": [
+          "smoking_history",
+          "smoke_age_start",
+          "smoke_age_stop",
+          "num_smoke_per_day",
+          "num_pack_years_sm",
+          "smoking_second_hand",
+          "smoking_inferred",
+          "alcohol_consum",
+          "num_yrs_alc_con"
+        ]
+      },
+      {
+        "category": "Diagnosis, staging and pathology",
+        "evidence_columns": [
+          "tumor_site_original",
+          "tumor_site_curated",
+          "tumor_focality",
+          "tumor_size_cm",
+          "histologic_type",
+          "histologic_grade",
+          "tumor_necrosis",
+          "patho_staging_pt",
+          "patho_staging_pn",
+          "clinic_staging_dist_metas",
+          "tumor_stage",
+          "NAT_pathology_review",
+          "tumor_pathology_review"
+        ]
+      },
+      {
+        "category": "Clinical laboratory and molecular test results",
+        "evidence_columns": [
+          "P16",
+          "HPV_inference",
+          "ESTIMATE_stromal_score",
+          "ESTIMATE_immune_score",
+          "CD3_IHC_count",
+          "stemness_score",
+          "mutation_count",
+          "neoAntigen_count",
+          "chr_instability_idx",
+          "integrated_subtype",
+          "transcriptomic_subtype"
+        ]
+      }
+    ],
+    "data_types": [
+      {
+        "category": "Immunoassays and cytometry",
+        "evidence_columns": [
+          "P16",
+          "CD3_IHC_count"
+        ]
+      },
+      {
+        "category": "Pathology and microscopy imaging",
+        "evidence_columns": [
+          "NAT_pathology_review",
+          "tumor_pathology_review"
+        ]
+      },
+      {
+        "category": "Transcriptomics",
+        "evidence_columns": [
+          "ESTIMATE_stromal_score",
+          "ESTIMATE_immune_score",
+          "stemness_score",
+          "integrated_subtype",
+          "transcriptomic_subtype"
+        ]
+      },
+      {
+        "category": "Variants and mutations",
+        "evidence_columns": [
+          "mutation_count",
+          "neoAntigen_count"
+        ]
+      },
+      {
+        "category": "Copy number and cytogenomics",
+        "evidence_columns": [
+          "chr_instability_idx"
+        ]
+      }
+    ]
+  },
+  "other": [],
+  "specific_concepts": [
+    {
+      "concept": "C3L participant identifiers",
+      "evidence_columns": [
+        "case_id"
+      ]
+    },
+    {
+      "concept": "age in years",
+      "evidence_columns": [
+        "age"
+      ]
+    },
+    {
+      "concept": "self-reported sex/gender",
+      "evidence_columns": [
+        "gender"
+      ]
+    },
+    {
+      "concept": "country of origin / collection site",
+      "evidence_columns": [
+        "country"
+      ]
+    },
+    {
+      "concept": "detailed smoking status categories",
+      "evidence_columns": [
+        "smoking_history"
+      ]
+    },
+    {
+      "concept": "smoking start age (years)",
+      "evidence_columns": [
+        "smoke_age_start"
+      ]
+    },
+    {
+      "concept": "smoking stop age (years)",
+      "evidence_columns": [
+        "smoke_age_stop"
+      ]
+    },
+    {
+      "concept": "cigarettes per day",
+      "evidence_columns": [
+        "num_smoke_per_day"
+      ]
+    },
+    {
+      "concept": "pack-years of smoking",
+      "evidence_columns": [
+        "num_pack_years_sm"
+      ]
+    },
+    {
+      "concept": "secondhand smoke exposure",
+      "evidence_columns": [
+        "smoking_second_hand"
+      ]
+    },
+    {
+      "concept": "inferred smoking evidence",
+      "evidence_columns": [
+        "smoking_inferred"
+      ]
+    },
+    {
+      "concept": "alcohol consumption category",
+      "evidence_columns": [
+        "alcohol_consum"
+      ]
+    },
+    {
+      "concept": "years of alcohol consumption",
+      "evidence_columns": [
+        "num_yrs_alc_con"
+      ]
+    },
+    {
+      "concept": "tumor primary site (original annotation)",
+      "evidence_columns": [
+        "tumor_site_original"
+      ]
+    },
+    {
+      "concept": "tumor primary site (curated)",
+      "evidence_columns": [
+        "tumor_site_curated"
+      ]
+    },
+    {
+      "concept": "tumor focality (unifocal/multifocal)",
+      "evidence_columns": [
+        "tumor_focality"
+      ]
+    },
+    {
+      "concept": "tumor size in cm",
+      "evidence_columns": [
+        "tumor_size_cm"
+      ]
+    },
+    {
+      "concept": "histologic tumor type (squamous variants)",
+      "evidence_columns": [
+        "histologic_type"
+      ]
+    },
+    {
+      "concept": "histologic grade (G1-G3)",
+      "evidence_columns": [
+        "histologic_grade"
+      ]
+    },
+    {
+      "concept": "tumor necrosis presence",
+      "evidence_columns": [
+        "tumor_necrosis"
+      ]
+    }
+  ],
+  "summary": "This file appears to be a per-participant clinical and molecular record (one row per case identifier) covering participant demographics, exposure history, diagnostic and pathology annotations, and derived molecular/omics scores. Domains include participant demographics, exposures, diagnosis/staging/pathology, and clinical laboratory/molecular results (transcriptomic, mutation and copy-number derived metrics). The content reflects a specialized study-level tumor cohort dataset rather than a generic file manifest or non-human model."
+}

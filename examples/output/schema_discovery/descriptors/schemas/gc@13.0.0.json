@@ -1,0 +1,46 @@
+{
+  "contents": {
+    "levels": [
+      "Study and program",
+      "Study design and enrollment",
+      "Participant and demographics",
+      "Diagnosis, staging and pathology",
+      "Treatment",
+      "Biospecimens",
+      "Model systems",
+      "Assay and experiment metadata",
+      "Data files and measurement results",
+      "Data management records"
+    ],
+    "data_types": [
+      "Sequencing reads and libraries",
+      "Proteomics",
+      "Pathology and microscopy imaging",
+      "Radiology imaging",
+      "Nanomaterial characterization",
+      "Generic file records"
+    ]
+  },
+  "distinctive_concepts": [
+    "consent_group (study-level consent cohort identifier)",
+    "phs_accession / study-accession (PHS/dbGaP accession on study node)",
+    "file.file_url_in_cds (cloud-URI for files using AWS S3 protocol)",
+    "file.data_access_level (file open/controlled/mixed access classification)",
+    "compound participant ID: participant.study_participant_id (study_id + '_' + participant_id)",
+    "compound investigator ID: investigator.investigator_id (study.study_id + '_' + email)",
+    "compound diagnosis ID: diagnosis.study_diagnosis_id (participant.study_participant_id + '_' + diagnosis_id)",
+    "compound characterization ID: Characterization_Characterization_ID (sample_id_charN pattern)",
+    "compound composition ID: Composition_Composition_ID (sample_id_compN pattern)",
+    "genomic_info.genomic_info_id (sequencing info identifier)",
+    "proteomic.proteomic_info_id (proteomics info identifier)",
+    "image.study_link_id (ID property for image node)",
+    "protocol.doi_url (protocol DOI/resolver URL)",
+    "version.data_version / version.model_version (dataset and model version identifiers)",
+    "pdx.tumor_not_mus_or_ebv_origin (PDX-specific origin validation flag)",
+    "MultiplexMicroscopy channel and spatial properties (size_x/size_y/size_z/size_c/physical_size_x etc.)",
+    "many modality-specific non-DICOM imaging protocol fields (NonDICOMCTimages, NonDICOMMRimages, NonDICOMPETimages, NonDICOMradiologyAllModalities IDs and acquisition parameters)",
+    "nanomaterial composition and functionalization fields (Nanomaterial_Entity_Type, Functionalizing_Entity_Type, Functionalizing_Entity_Inherent_Function_Type)",
+    "longitudinal temporal offsets for imaging: image.longitudinal_temporal_event_offset and longitudinal_temporal_event_type"
+  ],
+  "summary": "This model centers on core entities including study/program, participant, investigator, sample, diagnosis, treatment, PDX models, protocol, assay nodes (genomic_info, proteomic, Characterization, Composition) and data/file nodes (image, file, version). It covers biomedical assay domains for genomics, proteomics, pathology/multiplex microscopy, radiology (non-DICOM modalities), and detailed nanomaterial characterization and composition. The model targets specialized paradigms (nanomaterials characterization, PDX model metadata, multi‑modal non‑DICOM imaging and proteomics) while also supporting general-purpose study and file repository functionality."
+}

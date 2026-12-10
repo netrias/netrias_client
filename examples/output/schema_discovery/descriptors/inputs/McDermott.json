@@ -1,0 +1,187 @@
+{
+  "contents": {
+    "levels": [
+      {
+        "category": "Participant and demographics",
+        "evidence_columns": [
+          "CPTAC Case ID",
+          "Age in Months at Time of Tissue Procurement \t",
+          "Gender",
+          "Race",
+          "Ethnicity",
+          "Jewish Religion/Heritage"
+        ]
+      },
+      {
+        "category": "Biospecimens",
+        "evidence_columns": [
+          "Tumor analyzed",
+          "Normal FT analyzed",
+          "Ischemia Time for Tumor Tissue"
+        ]
+      },
+      {
+        "category": "Diagnosis, staging and pathology",
+        "evidence_columns": [
+          "Site of Disease",
+          "Anatomic site of Tumor Specimen",
+          "Anatomic Lateral Position of Tumor Specimen",
+          "Histological Subtype",
+          "Method of Initial Pathologic Diagnosis",
+          "Tumor Stage (Pathological) Ovary FIGO Staging System",
+          "Tumor Grade",
+          "Tumor Residual Disease (for the max diameter of the largest remaining tumor nodule)"
+        ]
+      },
+      {
+        "category": "Family history and exposures",
+        "evidence_columns": [
+          "History of Other Malignancy?"
+        ]
+      },
+      {
+        "category": "Treatment",
+        "evidence_columns": [
+          "History of Systemic Chemotherapy?",
+          "History or Radiation Therapy for Any Prior Malignancy That Involves Treatment to the Abdomen or Pelvis?",
+          "History of Hormonal Therapy for Cancer within the Last Five Years?",
+          "History of Neo-Adjuvant Treatment to Tumor Specimen Submitted for CPTAC"
+        ]
+      }
+    ],
+    "data_types": [
+      {
+        "category": "Clinical and biospecimen documents",
+        "evidence_columns": [
+          "Tumor analyzed",
+          "Normal FT analyzed",
+          "Ischemia Time for Tumor Tissue"
+        ]
+      }
+    ]
+  },
+  "other": [],
+  "specific_concepts": [
+    {
+      "concept": "CPTAC Case ID (participant case identifiers)",
+      "evidence_columns": [
+        "CPTAC Case ID"
+      ]
+    },
+    {
+      "concept": "Tumor analyzed sample identifiers (prefix C01OV)",
+      "evidence_columns": [
+        "Tumor analyzed"
+      ]
+    },
+    {
+      "concept": "Normal FT analyzed sample identifiers (prefix N01OV)",
+      "evidence_columns": [
+        "Normal FT analyzed"
+      ]
+    },
+    {
+      "concept": "Age in Months at Time of Tissue Procurement",
+      "evidence_columns": [
+        "Age in Months at Time of Tissue Procurement \t"
+      ]
+    },
+    {
+      "concept": "Gender (Female)",
+      "evidence_columns": [
+        "Gender"
+      ]
+    },
+    {
+      "concept": "Race (White; Asian; Black or African American; American Indian or Alaska Native)",
+      "evidence_columns": [
+        "Race"
+      ]
+    },
+    {
+      "concept": "Ethnicity (Not Hispanic or Latino; Hispanic or Latino; Unknown)",
+      "evidence_columns": [
+        "Ethnicity"
+      ]
+    },
+    {
+      "concept": "Jewish Religion/Heritage (Not Jewish; Ashkenazi; Jewish, NOS)",
+      "evidence_columns": [
+        "Jewish Religion/Heritage"
+      ]
+    },
+    {
+      "concept": "Site of Disease (Ovary; Fallopian tube; Peritoneum)",
+      "evidence_columns": [
+        "Site of Disease"
+      ]
+    },
+    {
+      "concept": "Anatomic site of Tumor Specimen (Ovary; Omentum; Peritoneum; Pelvic mass)",
+      "evidence_columns": [
+        "Anatomic site of Tumor Specimen"
+      ]
+    },
+    {
+      "concept": "Anatomic Lateral Position of Tumor Specimen (Right; Left; Bilateral)",
+      "evidence_columns": [
+        "Anatomic Lateral Position of Tumor Specimen"
+      ]
+    },
+    {
+      "concept": "Histological Subtype (Serous Adenocarcinoma)",
+      "evidence_columns": [
+        "Histological Subtype"
+      ]
+    },
+    {
+      "concept": "Method of Initial Pathologic Diagnosis (Tumor resection; Excisional Biopsy; Incisional Biopsy)",
+      "evidence_columns": [
+        "Method of Initial Pathologic Diagnosis"
+      ]
+    },
+    {
+      "concept": "Tumor Stage (Pathological) Ovary FIGO Staging System (IIIA; IIIB; IIIC; IV; IIB)",
+      "evidence_columns": [
+        "Tumor Stage (Pathological) Ovary FIGO Staging System"
+      ]
+    },
+    {
+      "concept": "Tumor Grade (G1; G2; G3; GX; GB)",
+      "evidence_columns": [
+        "Tumor Grade"
+      ]
+    },
+    {
+      "concept": "Tumor Residual Disease (1-10 mm; 11-20 mm; greater than 20 mm)",
+      "evidence_columns": [
+        "Tumor Residual Disease (for the max diameter of the largest remaining tumor nodule)"
+      ]
+    },
+    {
+      "concept": "History of Other Malignancy (No; Yes, History of Other Cancer Greater Than One Year Ago)",
+      "evidence_columns": [
+        "History of Other Malignancy?"
+      ]
+    },
+    {
+      "concept": "History of Systemic Chemotherapy (Yes; No)",
+      "evidence_columns": [
+        "History of Systemic Chemotherapy?"
+      ]
+    },
+    {
+      "concept": "History of Neo-Adjuvant Treatment to Tumor Specimen Submitted for CPTAC (No)",
+      "evidence_columns": [
+        "History of Neo-Adjuvant Treatment to Tumor Specimen Submitted for CPTAC"
+      ]
+    },
+    {
+      "concept": "Ischemia Time for Tumor Tissue (numeric values)",
+      "evidence_columns": [
+        "Ischemia Time for Tumor Tissue"
+      ]
+    }
+  ],
+  "summary": "Records appear to be per-participant / per-case with explicit links to tumor and normal biospecimen identifiers. The file covers participant demographics, diagnosis/staging and pathology details, treatment history, and biospecimen metadata. This is a general study-level clinical/biospecimen submission rather than a specialized clinical-trial or non-human model dataset."
+}

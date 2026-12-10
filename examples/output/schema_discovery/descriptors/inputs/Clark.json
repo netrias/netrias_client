@@ -1,0 +1,138 @@
+{
+  "contents": {
+    "levels": [
+      {
+        "category": "Participant and demographics",
+        "evidence_columns": [
+          "Case_ID",
+          "Gender",
+          "Age",
+          "BMI",
+          "Race",
+          "Ethnicity_Self_Identify"
+        ]
+      },
+      {
+        "category": "Biospecimens",
+        "evidence_columns": [
+          "Tumor/Normal"
+        ]
+      },
+      {
+        "category": "Diagnosis, staging and pathology",
+        "evidence_columns": [
+          "Tumor_Site",
+          "Tumor_Site_Other",
+          "Tumor_Size_cm",
+          "Tumor_Focality",
+          "Histologic_Type",
+          "Grade",
+          "Tumor_Stage_Pathological",
+          "Path_Stage_Primary_Tumor_pT",
+          "Path_Stage_Reg_Lymph_Nodes_pN"
+        ]
+      }
+    ],
+    "data_types": []
+  },
+  "other": [],
+  "specific_concepts": [
+    {
+      "concept": "C3L-00004 (case identifier pattern)",
+      "evidence_columns": [
+        "Case_ID"
+      ]
+    },
+    {
+      "concept": "Tumor/Normal flag (T, TN)",
+      "evidence_columns": [
+        "Tumor/Normal"
+      ]
+    },
+    {
+      "concept": "Sex/Gender (Male, Female)",
+      "evidence_columns": [
+        "Gender"
+      ]
+    },
+    {
+      "concept": "Age in years (numeric strings)",
+      "evidence_columns": [
+        "Age"
+      ]
+    },
+    {
+      "concept": "Body mass index (BMI) numeric values",
+      "evidence_columns": [
+        "BMI"
+      ]
+    },
+    {
+      "concept": "Race categories (White, Black or African American, Asian)",
+      "evidence_columns": [
+        "Race"
+      ]
+    },
+    {
+      "concept": "Self-identified ethnicity (Hispanic, Caucasian, medical record note)",
+      "evidence_columns": [
+        "Ethnicity_Self_Identify"
+      ]
+    },
+    {
+      "concept": "Tumor anatomical site (Upper pole, Middle, Lower pole)",
+      "evidence_columns": [
+        "Tumor_Site"
+      ]
+    },
+    {
+      "concept": "Tumor site free-text other (Kidney, HILAR, posterior central)",
+      "evidence_columns": [
+        "Tumor_Site_Other"
+      ]
+    },
+    {
+      "concept": "Tumor size in centimeters (4.0, 12.0, 8.0)",
+      "evidence_columns": [
+        "Tumor_Size_cm"
+      ]
+    },
+    {
+      "concept": "Tumor focality (Unifocal, Multifocal)",
+      "evidence_columns": [
+        "Tumor_Focality"
+      ]
+    },
+    {
+      "concept": "Histologic type (Clear cell renal cell carcinoma)",
+      "evidence_columns": [
+        "Histologic_Type"
+      ]
+    },
+    {
+      "concept": "Tumor grade (G1, G2, G3, G4)",
+      "evidence_columns": [
+        "Grade"
+      ]
+    },
+    {
+      "concept": "Pathological stage summary (Stage I–IV)",
+      "evidence_columns": [
+        "Tumor_Stage_Pathological"
+      ]
+    },
+    {
+      "concept": "Pathologic primary tumor stage (pT1a, pT3a, pT2b)",
+      "evidence_columns": [
+        "Path_Stage_Primary_Tumor_pT"
+      ]
+    },
+    {
+      "concept": "Pathologic regional lymph node stage (pNX, pN0, pN1)",
+      "evidence_columns": [
+        "Path_Stage_Reg_Lymph_Nodes_pN"
+      ]
+    }
+  ],
+  "summary": "Records appear at the per-participant (case) level with one row per participant/case identifier. The file contains participant demographics and anthropometrics plus clinical diagnosis, tumor anatomy, pathological staging and histologic descriptors, and biospecimen sample-type labeling. This is a general study/repository clinical-pathology table (not a clinical trial or assay manifest) documenting patient/tumor metadata for renal cell carcinoma cases."
+}

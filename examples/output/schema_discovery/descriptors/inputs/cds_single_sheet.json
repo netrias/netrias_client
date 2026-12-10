@@ -1,0 +1,505 @@
+{
+  "contents": {
+    "levels": [
+      {
+        "category": "Diagnosis, staging and pathology",
+        "evidence_columns": [
+          "primary_diagnosis",
+          "tissue_or_organ_of_origin",
+          "site_of_resection_or_biopsy",
+          "tumor_grade"
+        ]
+      },
+      {
+        "category": "Study and program",
+        "evidence_columns": [
+          "phs_accession",
+          "study_name",
+          "study_acronym",
+          "number_of_participants",
+          "number_of_samples",
+          "study_data_types",
+          "experimental_strategy_and_data_subtype",
+          "acl",
+          "role_or_affiliation",
+          "title",
+          "first_name",
+          "last_name",
+          "email"
+        ]
+      },
+      {
+        "category": "Participant and demographics",
+        "evidence_columns": [
+          "participant_id",
+          "gender",
+          "race",
+          "ethnicity",
+          "age_at_diagnosis"
+        ]
+      },
+      {
+        "category": "Biospecimens",
+        "evidence_columns": [
+          "sample_id",
+          "sample_type"
+        ]
+      },
+      {
+        "category": "Data files and measurement results",
+        "evidence_columns": [
+          "file_name",
+          "file_type",
+          "file_size",
+          "md5sum",
+          "file_url_in_cds",
+          "HTAN_Data_File_ID"
+        ]
+      },
+      {
+        "category": "Assay and experiment metadata",
+        "evidence_columns": [
+          "library_id",
+          "library_strategy",
+          "library_source",
+          "library_selection",
+          "library_layout",
+          "platform",
+          "instrument_model",
+          "reference_genome_assembly"
+        ]
+      },
+      {
+        "category": "Clinical assessments and follow-up",
+        "evidence_columns": [
+          "days_to_last_followup"
+        ]
+      },
+      {
+        "category": "Outcomes and response",
+        "evidence_columns": [
+          "progression_or_recurrence",
+          "days_to_recurrence",
+          "days_to_last_known_disease_status"
+        ]
+      }
+    ],
+    "data_types": [
+      {
+        "category": "Generic file records",
+        "evidence_columns": [
+          "study_data_types",
+          "file_name",
+          "file_type",
+          "file_size",
+          "md5sum",
+          "file_url_in_cds",
+          "HTAN_Data_File_ID"
+        ]
+      },
+      {
+        "category": "Sequencing reads and libraries",
+        "evidence_columns": [
+          "experimental_strategy_and_data_subtype",
+          "library_id",
+          "library_strategy",
+          "library_source",
+          "library_selection",
+          "library_layout",
+          "platform",
+          "instrument_model",
+          "reference_genome_assembly",
+          "custom_assembly_fasta_file_for_alignment",
+          "bases",
+          "number_of_reads",
+          "coverage",
+          "avg_read_length",
+          "sequence_alignment_software"
+        ]
+      },
+      {
+        "category": "Epigenomics",
+        "evidence_columns": [
+          "methylation_platform"
+        ]
+      }
+    ]
+  },
+  "other": [
+    {
+      "description": "authorization or access-control token/field (no sample values provided)",
+      "evidence_columns": [
+        "authz"
+      ]
+    },
+    {
+      "description": "person name middle initial (no sample values provided)",
+      "evidence_columns": [
+        "middle_name"
+      ]
+    },
+    {
+      "description": "name suffix (no sample values provided)",
+      "evidence_columns": [
+        "suffix"
+      ]
+    },
+    {
+      "description": "funder metadata (no sample values provided)",
+      "evidence_columns": [
+        "funding_agency"
+      ]
+    },
+    {
+      "description": "funder program name (no sample values provided)",
+      "evidence_columns": [
+        "funding_source_program_name"
+      ]
+    },
+    {
+      "description": "grant identifier (no sample values provided)",
+      "evidence_columns": [
+        "grant_id"
+      ]
+    },
+    {
+      "description": "clinical trial repository identifier (no sample values provided)",
+      "evidence_columns": [
+        "clinical_trial_repository"
+      ]
+    },
+    {
+      "description": "clinical trial identifier (no sample values provided)",
+      "evidence_columns": [
+        "clinical_trial_identifier"
+      ]
+    },
+    {
+      "description": "clinical trial arm label (no sample values provided)",
+      "evidence_columns": [
+        "clinical_trial_arm"
+      ]
+    },
+    {
+      "description": "organism/species field (no sample values provided)",
+      "evidence_columns": [
+        "organism_species"
+      ]
+    },
+    {
+      "description": "age-cohort descriptor (no sample values provided)",
+      "evidence_columns": [
+        "adult_or_childhood_study"
+      ]
+    },
+    {
+      "description": "dbGaP subject identifier (no sample values provided)",
+      "evidence_columns": [
+        "dbGaP_subject_id"
+      ]
+    },
+    {
+      "description": "free-text sample description (no sample values provided)",
+      "evidence_columns": [
+        "sample_description"
+      ]
+    },
+    {
+      "description": "biosample accession identifier (no sample values provided)",
+      "evidence_columns": [
+        "biosample_accession"
+      ]
+    },
+    {
+      "description": "higher-level sample category (no sample values provided)",
+      "evidence_columns": [
+        "sample_type_category"
+      ]
+    },
+    {
+      "description": "tumor vs normal status for the sample (no sample values provided)",
+      "evidence_columns": [
+        "sample_tumor_status"
+      ]
+    },
+    {
+      "description": "anatomic site of sample (no sample values provided)",
+      "evidence_columns": [
+        "sample_anatomic_site"
+      ]
+    },
+    {
+      "description": "sample age at collection (no sample values provided)",
+      "evidence_columns": [
+        "sample_age_at_collection"
+      ]
+    },
+    {
+      "description": "parent specimen identifier (no sample values provided)",
+      "evidence_columns": [
+        "derived_from_specimen"
+      ]
+    },
+    {
+      "description": "checksum value (no sample values provided)",
+      "evidence_columns": [
+        "checksum_value"
+      ]
+    },
+    {
+      "description": "checksum algorithm name (no sample values provided)",
+      "evidence_columns": [
+        "checksum_algorithm"
+      ]
+    },
+    {
+      "description": "data access or mapping level (no sample values provided)",
+      "evidence_columns": [
+        "file_mapping_level"
+      ]
+    },
+    {
+      "description": "design description (no sample values provided)",
+      "evidence_columns": [
+        "design_description"
+      ]
+    },
+    {
+      "description": "custom assembly file reference (no sample values provided)",
+      "evidence_columns": [
+        "custom_assembly_fasta_file_for_alignment"
+      ]
+    },
+    {
+      "description": "bases (per-file/assay numeric metric) (no sample values provided)",
+      "evidence_columns": [
+        "bases"
+      ]
+    },
+    {
+      "description": "read count (no sample values provided)",
+      "evidence_columns": [
+        "number_of_reads"
+      ]
+    },
+    {
+      "description": "coverage metric (no sample values provided)",
+      "evidence_columns": [
+        "coverage"
+      ]
+    },
+    {
+      "description": "average read length (no sample values provided)",
+      "evidence_columns": [
+        "avg_read_length"
+      ]
+    },
+    {
+      "description": "alignment software (no sample values provided)",
+      "evidence_columns": [
+        "sequence_alignment_software"
+      ]
+    },
+    {
+      "description": "reporter label (no sample values provided)",
+      "evidence_columns": [
+        "reporter_label"
+      ]
+    },
+    {
+      "description": "methylation assay platform (no sample values provided)",
+      "evidence_columns": [
+        "methylation_platform"
+      ]
+    },
+    {
+      "description": "disease type field (no sample values provided)",
+      "evidence_columns": [
+        "disease_type"
+      ]
+    },
+    {
+      "description": "primary site field (no sample values provided)",
+      "evidence_columns": [
+        "primary_site"
+      ]
+    },
+    {
+      "description": "vital status (no sample values provided)",
+      "evidence_columns": [
+        "vital_status"
+      ]
+    },
+    {
+      "description": "morphology code/description (no sample values provided)",
+      "evidence_columns": [
+        "morphology"
+      ]
+    },
+    {
+      "description": "clinical tumor (T) stage (no sample values provided)",
+      "evidence_columns": [
+        "tumor_stage_clinical_t"
+      ]
+    },
+    {
+      "description": "clinical node (N) stage (no sample values provided)",
+      "evidence_columns": [
+        "tumor_stage_clinical_n"
+      ]
+    },
+    {
+      "description": "clinical metastasis (M) stage (no sample values provided)",
+      "evidence_columns": [
+        "tumor_stage_clinical_m"
+      ]
+    },
+    {
+      "description": "last known disease status (no sample values provided)",
+      "evidence_columns": [
+        "last_known_disease_status"
+      ]
+    },
+    {
+      "description": "treatment modality (no sample values provided)",
+      "evidence_columns": [
+        "treatment_type"
+      ]
+    },
+    {
+      "description": "timing to treatment (no sample values provided)",
+      "evidence_columns": [
+        "days_to_treatment"
+      ]
+    },
+    {
+      "description": "treatment outcome (no sample values provided)",
+      "evidence_columns": [
+        "treatment_outcome"
+      ]
+    },
+    {
+      "description": "therapeutic agent list (no sample values provided)",
+      "evidence_columns": [
+        "therapeutic_agents"
+      ]
+    }
+  ],
+  "specific_concepts": [
+    {
+      "concept": "phs002371.v7.p1",
+      "evidence_columns": [
+        "phs_accession"
+      ]
+    },
+    {
+      "concept": "Human Tumor Atlas Network (HTAN) primary sequencing data",
+      "evidence_columns": [
+        "study_name"
+      ]
+    },
+    {
+      "concept": "HTAN",
+      "evidence_columns": [
+        "study_acronym"
+      ]
+    },
+    {
+      "concept": "WXS; RNA-Seq",
+      "evidence_columns": [
+        "experimental_strategy_and_data_subtype"
+      ]
+    },
+    {
+      "concept": "['phs002371']",
+      "evidence_columns": [
+        "acl"
+      ]
+    },
+    {
+      "concept": "HTA10_05",
+      "evidence_columns": [
+        "participant_id"
+      ]
+    },
+    {
+      "concept": "HTA4_1020_4076",
+      "evidence_columns": [
+        "sample_id"
+      ]
+    },
+    {
+      "concept": "possorted_genome_bam.bam",
+      "evidence_columns": [
+        "file_name"
+      ]
+    },
+    {
+      "concept": "FASTQ",
+      "evidence_columns": [
+        "file_type"
+      ]
+    },
+    {
+      "concept": "424107188323d83a82feadd5385e798a",
+      "evidence_columns": [
+        "md5sum"
+      ]
+    },
+    {
+      "concept": "s3://cds-243-phs002371/v24.8.1.seq/htan-dcc-stanford/hic_level_2/combined.hg38.nodups.pairs.hic",
+      "evidence_columns": [
+        "file_url_in_cds"
+      ]
+    },
+    {
+      "concept": "RNA-Seq",
+      "evidence_columns": [
+        "library_strategy"
+      ]
+    },
+    {
+      "concept": "TRANSCRIPTOMIC SINGLE CELL",
+      "evidence_columns": [
+        "library_source"
+      ]
+    },
+    {
+      "concept": "Paired-end",
+      "evidence_columns": [
+        "library_layout"
+      ]
+    },
+    {
+      "concept": "ILLUMINA",
+      "evidence_columns": [
+        "platform"
+      ]
+    },
+    {
+      "concept": "Illumina NovaSeq 6000",
+      "evidence_columns": [
+        "instrument_model"
+      ]
+    },
+    {
+      "concept": "GRCh38.p13",
+      "evidence_columns": [
+        "reference_genome_assembly"
+      ]
+    },
+    {
+      "concept": "Breast",
+      "evidence_columns": [
+        "tissue_or_organ_of_origin"
+      ]
+    },
+    {
+      "concept": "HTA10_0000_42410718832338308254033538547980",
+      "evidence_columns": [
+        "HTAN_Data_File_ID"
+      ]
+    }
+  ],
+  "summary": "This file is a mixed file- and specimen-level manifest: records describe repository study metadata, participants, biospecimens, assay/library metadata, and individual data files. Domains covered include study/program identifiers and personnel, participant demographics and diagnosis/pathology, biospecimen identifiers and types, sequencing/assay metadata, and file-level records (names, sizes, checksums, cloud URIs). The content corresponds to a repository submission for HTAN (a large tumor atlas sequencing resource) rather than a single clinical trial or a non-human model dataset."
+}

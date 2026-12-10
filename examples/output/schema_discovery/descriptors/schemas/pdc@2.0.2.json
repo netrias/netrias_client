@@ -1,0 +1,39 @@
+{
+  "contents": {
+    "levels": [
+      "Study and program",
+      "Participant and demographics",
+      "Family history and exposures",
+      "Diagnosis, staging and pathology",
+      "Treatment",
+      "Clinical assessments and follow-up",
+      "Biospecimens",
+      "Assay and experiment metadata",
+      "Analysis pipelines",
+      "Data files and measurement results"
+    ],
+    "data_types": [
+      "Proteomics",
+      "Generic file records"
+    ]
+  },
+  "distinctive_concepts": [
+    "protocol: chromatography_dimensions_count (number of chromatographic dimensions)",
+    "protocol: digestion_reagent (enzyme/reagent used for digestion)",
+    "protocol: isobaric_labeling_reagent (isobaric reagent set, e.g., TMT, iTRAQ)",
+    "protocol: quantitation_strategy (strategy for differential analysis, e.g., MS1/MS2/isobaric)",
+    "protocol: gradient_length and gradient_length_uom (chromatography gradient time and units)",
+    "file: access (controlled vs open access tier)",
+    "file: sha1 (file checksum)",
+    "file: dbgap_control_number (cross-reference to dbGaP study)",
+    "aliquot_run_metadata: acquisition_file_name and folder_name (representative raw file and run grouping)",
+    "aliquot_run_metadata: protocol_id / protocol_submitter_id (links to protocol)",
+    "study_run_metadata: isobaric-channel fields (tmt_*, itraq_*, label_free, plex_or_folder_name)",
+    "aliquot / case: *_submitter_id (aliquot_submitter_id, case_submitter_id, sample_submitter_id) for submitter identifiers",
+    "gene: gene_id, gene_name, authority, organism (gene identifiers and organism)",
+    "gene_abundance / protein_abundance: log2_ratio / log_ratio, precursor_area, spectral_count, distinct_peptide (quantitative result fields)",
+    "workflow_metadata: workflow and tool version fields (raw_data_processing, ms1_data_analysis, cptac_* tool/version fields)",
+    "program / project / study: program_submitter_id / study_submitter_id / study_shortname (study/project submitter identifiers and short names)"
+  ],
+  "summary": "Core entity nodes include study/program, project, case (participant), sample/aliquot/portion/analyte (biospecimens), assay/run metadata (aliquot_run_metadata, study_run_metadata, protocol), workflow metadata, and files plus gene/protein abundance result tables. The model is focused on proteomics assay data (detailed chromatography, digestion, labeling and quantitation fields) alongside generic file records and clinical/demographic/diagnosis metadata. This is a proteomics-specialized study/file repository model (linking submitter identifiers, protocol and workflow tool/version metadata, and checksummed files) rather than a general-purpose non-proteomics or non-human-specific schema."
+}

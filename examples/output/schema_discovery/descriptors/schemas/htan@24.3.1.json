@@ -1,0 +1,43 @@
+{
+  "contents": {
+    "levels": [
+      "Participant and demographics",
+      "Family history and exposures",
+      "Diagnosis, staging and pathology",
+      "Treatment",
+      "Clinical assessments and follow-up",
+      "Clinical laboratory and molecular test results",
+      "Biospecimens",
+      "Assay and experiment metadata",
+      "Data files and measurement results"
+    ],
+    "data_types": [
+      "Sequencing reads and libraries",
+      "Variants and mutations",
+      "Transcriptomics",
+      "Epigenomics",
+      "Proteomics",
+      "Spatial omics",
+      "Pathology and microscopy imaging"
+    ]
+  },
+  "distinctive_concepts": [
+    "HTANParticipantID (Demographics/Patient) — site-assigned participant identifier",
+    "HTANDataFileID (file-level) — HTAN self-identifier for data files",
+    "HTANParentBiospecimenID (file-level) — HTAN biospecimen parent identifier(s) for files",
+    "HTANParentDataFileID (derived-file linkage) — HTAN ID(s) of source file(s) from which files were derived",
+    "HTANBiospecimenID / HTANParentID (Biospecimen / SRRSBiospecimen) — HTAN biospecimen identifiers and parent relationships",
+    "Checksum (ScRNA_seqLevel2, Slide_seqLevel2) — MD5 checksum of BAM file",
+    "Filename / FileFormat (BulkMethylation_seqLevel1, etc.) — file name and file format attributes",
+    "RunID (Slide_seqLevel3 / Visium) — unique identifier for a spatial transcriptomics run/slide",
+    "SequencingPlatform (Slide/Sc/HI-C/Bulk) — instrument model/platform used for sequencing",
+    "LibraryPreparationKitName / Vendor / Version (BulkRNA/GeoMx/etc.) — library kit metadata",
+    "ProtocolLink / QCWorkflowLink / WorkflowLink (multiple assay levels) — link to protocol or workflow used",
+    "ROI coordinates & identifiers (NanoStringGeoMx DSP ROIs) — ROIXCoordinate, ROIYCoordinate, ROIname, Slidename",
+    "Channel-level imaging identifiers (ImagingLevel3Channels) — ChannelID, ChannelName, AntibodyName, Fluorophore",
+    "Spatial slide identifiers (Visium) — SlideID, CaptureArea, SlideVersion, PermeabilizationTime",
+    "MolecularTest variant fields (MolecularTest) — GeneSymbol, AAChange, VariantType, VariantOrigin",
+    "Sequencing QC and metrics (BulkRNA/BulkWES/BulkMethylation/Sc*) — TotalReads, MeanCoverage, ProportionReadsMapped, AdapterContent, DuplicateRemovalSoftware"
+  ],
+  "summary": "Core entity nodes are participant/patient and demographics, biospecimen (including SRRSBiospecimen), assay/experiment metadata, and many modality-specific data-file nodes. The model covers multi-omic biomedical domains including bulk and single-cell sequencing, epigenomics, spatial transcriptomics (Visium and GeoMx), imaging and segmentation, electron microscopy, and proteomics/mass spectrometry. It is designed for multi-modal and spatial/single-cell-centered studies and functions as a general-purpose study/file metadata model with strong support for spatial and single-cell assay linkage, provenance (HTAN IDs, parent file/biospecimen IDs), and file-level QC/workflow metadata."
+}

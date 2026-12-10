@@ -50,6 +50,12 @@ release = "netrias_client.scripts:release"
 
 
 [project.optional-dependencies]
+descriptor-generation = [
+    "openai>=1.60",
+]
+schema-discovery = [
+    "PyYAML>=6.0",
+]
 dev = [
     "pytest>=9.0.3",
     "pytest-asyncio>=0.23",

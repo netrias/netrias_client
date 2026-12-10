@@ -1,0 +1,52 @@
+{
+  "contents": {
+    "levels": [
+      "Study and program",
+      "Participant and demographics",
+      "Family history and exposures",
+      "Diagnosis, staging and pathology",
+      "Treatment",
+      "Clinical assessments and follow-up",
+      "Clinical laboratory and molecular test results",
+      "Biospecimens",
+      "Assay and experiment metadata",
+      "Analysis pipelines",
+      "Data files and measurement results",
+      "Data management records"
+    ],
+    "data_types": [
+      "Sequencing reads and libraries",
+      "Variants and mutations",
+      "Copy number and cytogenomics",
+      "Transcriptomics",
+      "Epigenomics",
+      "Proteomics",
+      "Pathology and microscopy imaging",
+      "Clinical and biospecimen documents",
+      "Generic file records"
+    ]
+  },
+  "distinctive_concepts": [
+    "molecular_test.aa_change (amino-acid change, e.g., R116Q)",
+    "molecular_test.variant_origin (Germline Mutation / Somatic Mutation / Unknown)",
+    "molecular_test.variant_type (Allele / Chromosomal Rearrangement / Deletion Mutation, etc.)",
+    "molecular_test.test_value / test_units / test_value_range (numeric/text test result with units or range)",
+    "read_group_qc.per_base_sequence_quality and related QC metrics (per-base, per-sequence, duplication, GC%)",
+    "read_group.adapter_sequence / adapter_name / to_trim_adapter_sequence (adapter info and trimming flag)",
+    "read_group.is_paired_end and read_length (paired-end flag and read length)",
+    "read_group.single_cell_library and read_group.number_expect_cells (single-cell library strategy and expected cell count)",
+    "aligned_reads.mean_coverage / proportion_coverage_30x / tumor_purity / tumor_ploidy (alignment QC and tumor metrics)",
+    "aggregated_somatic_mutation.data_format and data_type (file-level format/type annotations linking to many file nodes)",
+    "masked_methylation_array.channel (color channel: Green/Red) and chip/plate/position identifiers",
+    "pathology_detail.percent_tumor_nuclei and numerous tumor morphology metrics (tumor dimensions, necrosis_percent, margin_status)",
+    "treatment.clinical_trial_indicator and treatment.protocol_identifier (trial indicator and protocol id)",
+    "follow_up.timepoint_category and follow_up.days_to_first_event (timepoint semantics and event timing)",
+    "exposure.exposure_source / exposure.exposure_duration_hrs_per_day / exposure.age_at_last_exposure (detailed exposure descriptors)",
+    "aliquot.samples / aliquot.analytes / aliquot.source_center (aliquot relations to samples, analytes, centers)",
+    "annotation.* collections that cross-reference files and entities (e.g., cases, aliquots, read_groups, workflows)",
+    "workflow.workflow_type for alignment_cocleaning_workflow and other pipeline nodes (named harmonization/analysis workflows)",
+    "file.related_files / file.derived_files / file.platforms (file provenance and derivation relationships)",
+    "read_group_qc.total_sequences and read_group_qc.percent_gc_content (global QC counters)"
+  ],
+  "summary": "The model centers on core entity nodes including study/program (program, project, publication), subject/case and linked biospecimens (sample, aliquot, analyte, portion, slide), experiment/read group and QC metadata, processing workflows, and numerous harmonized data file types (aligned reads, mutation files, copy-number, expression, methylation, proteomics, and slide images). Biomedical domains covered are clinical and pathology annotations, molecular tests, sequencing and library metadata, variants and copy-number, transcriptomics and epigenomics, proteomics, and pathology imaging. This is a general-purpose harmonized study and file repository model (GDC-focused) supporting cancer-centric genomics and clinical/pathology data rather than a model limited to a single specialized experimental paradigm."
+}

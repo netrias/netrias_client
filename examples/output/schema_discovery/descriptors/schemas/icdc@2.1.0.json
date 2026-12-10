@@ -1,0 +1,43 @@
+{
+  "contents": {
+    "levels": [
+      "Study and program",
+      "Study design and enrollment",
+      "Participant and demographics",
+      "Diagnosis, staging and pathology",
+      "Treatment",
+      "Clinical assessments and follow-up",
+      "Outcomes and response",
+      "Clinical trial conduct",
+      "Biospecimens",
+      "Data files and measurement results",
+      "Data management records"
+    ],
+    "data_types": [
+      "Generic file records"
+    ]
+  },
+  "distinctive_concepts": [
+    "adverse_event.adverse_event_record_id (unique adverse event key)",
+    "adverse_event.adverse_event_grade_description (VCOG-CTCAE narrative grade)",
+    "adverse_event.attribution_to_ind / attribution_to_commercial / attribution_to_disease / attribution_to_research / attribution_to_other (qualitative causality attributions)",
+    "prior_therapy.prior_therapy_record_id (unique prior therapy key)",
+    "prior_surgery.prior_surgery_record_id (unique prior surgery key)",
+    "study_arm.arm_id (unique study arm key)",
+    "diagnosis.best_response (best overall response at subject level)",
+    "biospecimen_source.biospecimen_repository_acronym / biospecimen_repository_full_name (repository lookup key and full name)",
+    "physical_exam.physical_exam_record_id (unique physical exam key)",
+    "vital_signs.vital_signs_record_id (unique vital signs key)",
+    "canine_individual.canine_individual_id (loader-generated cross-study subject ID)",
+    "study.clinical_study_designation (study accession / human-friendly study code)",
+    "consent_group.consent_group_record_id (consent-group identifier)",
+    "cycle.cycle_record_id (unique treatment cycle key)",
+    "disease_extent.disease_extent_record_id (unique disease extent/evaluation key)",
+    "enrollment.enrollment_record_id (unique enrollment/case key)",
+    "registration.registration_id + registration_origin -> registration_record_id (cross-reference of alternate submitter IDs)",
+    "file.uuid (file unique identifier)",
+    "file.file_status (enumerated file checksum/storage status, e.g., md5summing / md5summed)",
+    "sample.physical_sample_type / sample.sample_preservation / sample.sample_site (detailed sample type, preservation and anatomical site)"
+  ],
+  "summary": "Core entity nodes include Study, Case (patient), Enrollment/Registration, Canine Individual (cross-study subject ID), Sample and Biospecimen Source, Diagnosis, Study Arm/Cohort, Cycle/Visit and clinical assessment nodes (Adverse Event, Physical Exam, Vital Signs), Prior Therapy/Prior Surgery, Disease Extent, File, and Human Relevance. The model covers veterinary oncology domains (canine clinical trials and biospecimens) with extensive clinical trial metadata, sample annotations, and file-record bookkeeping. This is a specialized, translational canine-focused study and file repository designed to support inter-study linking and human-relevance annotation rather than a generic omics-only or non-human-general-purpose model."
+}

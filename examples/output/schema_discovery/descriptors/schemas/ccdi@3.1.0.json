@@ -1,0 +1,42 @@
+{
+  "contents": {
+    "levels": [
+      "Study and program",
+      "Study design and enrollment",
+      "Participant and demographics",
+      "Family history and exposures",
+      "Diagnosis, staging and pathology",
+      "Treatment",
+      "Clinical assessments and follow-up",
+      "Outcomes and response",
+      "Clinical laboratory and molecular test results",
+      "Biospecimens",
+      "Model systems",
+      "Data files and measurement results",
+      "Data management records"
+    ],
+    "data_types": [
+      "Sequencing reads and libraries",
+      "Variants and mutations",
+      "Copy number and cytogenomics",
+      "Epigenomics",
+      "Pathology and microscopy imaging",
+      "Radiology imaging",
+      "Clinical and biospecimen documents",
+      "Generic file records"
+    ]
+  },
+  "distinctive_concepts": [
+    "genetic_analysis.chromosome_location — physical map location expressed as cytological chromosomal band or chromosome:start-end",
+    "genetic_analysis.karyotype — ISCN-described karyotype finding",
+    "study.curation_status — controlled curation status of a study (e.g., 'CCDI released', 'Under curation', 'Redacted')",
+    "study.size_of_data_being_uploaded — measure (bytes) of uploaded data file size",
+    "survival.follow_up_category — grouped text terms for post-study health status (e.g., 'adverse_event', 'comorbidity')",
+    "survival.follow_up_other — follow-up contact modality descriptors (e.g., 'Email Contact', 'In-clinic visit')",
+    "medical_history.medical_history_condition — coded/history condition terms for prior medical conditions",
+    "clinical_measure_file.participant_list — file-level identifier listing study participants",
+    "family_relationship.related_to_participant_id — identifier describing relatedness to a participant",
+    "laboratory_test.test_unit — unit code for reporting laboratory result values (e.g., '%', '1000/uL')"
+  ],
+  "summary": "Core entity nodes include study and program metadata, study design (consent_group, study_arm), participant records, clinical events (diagnosis, treatment, medical_history, survival, treatment_response), biospecimens and model systems (sample, cell_line, pdx), and a range of file nodes for sequencing, cytogenomics, methylation, pathology, radiology, clinical measure, and generic files. The model covers biomedical assay domains spanning sequencing/variants, copy-number/cytogenomics, epigenomics, imaging (pathology and radiology), and clinical/biospecimen documents. This is a general-purpose study and file repository model (supporting human participant studies and derived model systems) rather than a narrowly specialized paradigm."
+}

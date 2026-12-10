@@ -1,0 +1,248 @@
+{
+  "contents": {
+    "levels": [
+      {
+        "category": "Biospecimens",
+        "evidence_columns": [
+          "SampleID"
+        ]
+      },
+      {
+        "category": "Clinical assessments and follow-up",
+        "evidence_columns": [
+          "Clinical"
+        ]
+      },
+      {
+        "category": "Data files and measurement results",
+        "evidence_columns": [
+          "Mutation",
+          "CNV",
+          "miRNA-seq",
+          "mRNA-seq",
+          "Label-free Proteome",
+          "TMT Proteome",
+          "TMT Proteome (Normal)",
+          "TMT Phosphoproteome",
+          "TMT Phosphoproteome (Normal)"
+        ]
+      },
+      {
+        "category": "Participant and demographics",
+        "evidence_columns": [
+          "Age",
+          "Gender"
+        ]
+      },
+      {
+        "category": "Diagnosis, staging and pathology",
+        "evidence_columns": [
+          "Mucinous",
+          "Subsite",
+          "PT",
+          "PN",
+          "Stage",
+          "Vascular_Invasion",
+          "Lymphatic_Invasion",
+          "Perineural_Invasion",
+          "Synchronous_Tumors",
+          "Polyps_History",
+          "Polyps_Present",
+          "Tumor.Status"
+        ]
+      },
+      {
+        "category": "Clinical laboratory and molecular test results",
+        "evidence_columns": [
+          "CEA",
+          "POLE_mutation",
+          "MSH2_mutation",
+          "MSH6_mutation",
+          "PMS2_mutation",
+          "KRAS_mutation",
+          "NRAS_mutation",
+          "BRAF_mutation",
+          "mutation_rate",
+          "Hypermutation_status",
+          "MSI_PCR_Result",
+          "MSmutectFishercall"
+        ]
+      },
+      {
+        "category": "Outcomes and response",
+        "evidence_columns": [
+          "Vital.Status"
+        ]
+      },
+      {
+        "category": "Analysis pipelines",
+        "evidence_columns": [
+          "CMS",
+          "ProS",
+          "UMS",
+          "StromalScore",
+          "ImmuneScore",
+          "ESTIMATEScore",
+          "TumorPurity"
+        ]
+      }
+    ],
+    "data_types": [
+      {
+        "category": "Clinical and biospecimen documents",
+        "evidence_columns": [
+          "Clinical",
+          "CEA"
+        ]
+      },
+      {
+        "category": "Variants and mutations",
+        "evidence_columns": [
+          "Mutation",
+          "POLE_mutation",
+          "MSH2_mutation",
+          "MSH6_mutation",
+          "PMS2_mutation",
+          "KRAS_mutation",
+          "NRAS_mutation",
+          "BRAF_mutation",
+          "mutation_rate",
+          "Hypermutation_status",
+          "MSI_PCR_Result",
+          "MSmutectFishercall"
+        ]
+      },
+      {
+        "category": "Copy number and cytogenomics",
+        "evidence_columns": [
+          "CNV"
+        ]
+      },
+      {
+        "category": "Transcriptomics",
+        "evidence_columns": [
+          "miRNA-seq",
+          "mRNA-seq",
+          "CMS",
+          "ProS",
+          "UMS",
+          "StromalScore",
+          "ImmuneScore",
+          "ESTIMATEScore",
+          "TumorPurity"
+        ]
+      },
+      {
+        "category": "Proteomics",
+        "evidence_columns": [
+          "Label-free Proteome",
+          "TMT Proteome",
+          "TMT Proteome (Normal)",
+          "TMT Phosphoproteome",
+          "TMT Phosphoproteome (Normal)"
+        ]
+      }
+    ]
+  },
+  "other": [],
+  "specific_concepts": [
+    {
+      "concept": "MSI-high",
+      "evidence_columns": [
+        "MSI_PCR_Result"
+      ]
+    },
+    {
+      "concept": "MSS",
+      "evidence_columns": [
+        "MSI_PCR_Result",
+        "MSmutectFishercall"
+      ]
+    },
+    {
+      "concept": "MSI-H",
+      "evidence_columns": [
+        "MSmutectFishercall"
+      ]
+    },
+    {
+      "concept": "CMS2",
+      "evidence_columns": [
+        "CMS"
+      ]
+    },
+    {
+      "concept": "Stage III",
+      "evidence_columns": [
+        "Stage"
+      ]
+    },
+    {
+      "concept": "POLE_mutation",
+      "evidence_columns": [
+        "POLE_mutation"
+      ]
+    },
+    {
+      "concept": "KRAS_mutation",
+      "evidence_columns": [
+        "KRAS_mutation"
+      ]
+    },
+    {
+      "concept": "Hypermutation_status: hyper",
+      "evidence_columns": [
+        "Hypermutation_status"
+      ]
+    },
+    {
+      "concept": "TumorPurity",
+      "evidence_columns": [
+        "TumorPurity"
+      ]
+    },
+    {
+      "concept": "ImmuneScore",
+      "evidence_columns": [
+        "ImmuneScore"
+      ]
+    },
+    {
+      "concept": "StromalScore",
+      "evidence_columns": [
+        "StromalScore"
+      ]
+    },
+    {
+      "concept": "TMT Proteome (Normal)",
+      "evidence_columns": [
+        "TMT Proteome (Normal)"
+      ]
+    },
+    {
+      "concept": "TMT Phosphoproteome",
+      "evidence_columns": [
+        "TMT Phosphoproteome"
+      ]
+    },
+    {
+      "concept": "Label-free Proteome",
+      "evidence_columns": [
+        "Label-free Proteome"
+      ]
+    },
+    {
+      "concept": "mRNA-seq",
+      "evidence_columns": [
+        "mRNA-seq"
+      ]
+    },
+    {
+      "concept": "miRNA-seq",
+      "evidence_columns": [
+        "miRNA-seq"
+      ]
+    }
+  ],
+  "summary": "Records are per-sample (sample-level) with a sample identifier and presence/availability flags plus clinical and molecular annotations. The file covers clinical/demographic, diagnosis/staging/pathology, clinical laboratory and molecular test results, assay availability for multiple sequencing and proteomics assays, and computed transcriptomic-derived scores. This appears to be a specialized biomedical cohort dataset (not a clinical trial manifest) linking biospecimens, assay availability, and derived genomic/transcriptomic/proteomic measurements."
+}

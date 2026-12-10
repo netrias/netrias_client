@@ -1,0 +1,43 @@
+{
+  "contents": {
+    "levels": [
+      "Study and program",
+      "Study design and enrollment",
+      "Participant and demographics",
+      "Family history and exposures",
+      "Diagnosis, staging and pathology",
+      "Treatment",
+      "Outcomes and response",
+      "Biospecimens",
+      "Assay and experiment metadata",
+      "Data files and measurement results"
+    ],
+    "data_types": [
+      "Sequencing reads and libraries",
+      "Immunoassays and cytometry",
+      "Generic file records"
+    ]
+  },
+  "distinctive_concepts": [
+    "specimen.a260_a230 (nucleic acid purity ratio, numeric)",
+    "specimen.anatomical_collection_site (Uberon identifier for collection site)",
+    "specimen.collection_date (days from sample collection to initial pathologic diagnosis)",
+    "specimen.dna_integrity_number (genomic DNA fragmentation integrity number)",
+    "specimen.pbmc_recovery (whether resting period used after PBMC recovery)",
+    "specimen.quality_of_specimen (QC status like QC Pass / QC Failed)",
+    "specimen.specimen_category (biospecimen grouping e.g., Blood, Cell Line)",
+    "specimen.specimen_preservation_method (preservation method e.g., FFPE, EDTA)",
+    "cell_based_assay.positive_cell_detection (model used for positive cell detection)",
+    "cell_based_assay.roi_id (region-of-interest identifier)",
+    "immune_assay.antigen_type (antigen targeted, e.g., Peptide, Protein)",
+    "assay.assay_category (grouping: Cell Based, Immune, Next Generation Sequencing)",
+    "assay.assay_type (assay term e.g., ATAC-Seq, CyTOF, ELISA)",
+    "next_generation_sequencing_assay.sequencing_platform (sequencer vendor/type)",
+    "next_generation_sequencing_assay.library_preparation_kit (library kit name)",
+    "next_generation_sequencing_assay.paired_end_sequencing (Paired-End/Single-End/Long Read)",
+    "radiotherapy.radiation_dose and radiotherapy.total_radiation_dose_units (dose and units)",
+    "therapy.therapy_name and therapy.therapy_dose_units (therapy term and dose units)",
+    "consent_group (set of participants with same consent, linked to dbGaP)"
+  ],
+  "summary": "The model centers on core entities: Study/Program, Study Design (cohort, study_arm, consent_group), Participant and Demographics, Diagnosis, Treatment (therapy, radiotherapy, surgery), Specimen, Assay nodes (cell-based, immune, next-generation sequencing), Image Collection and File records. It supports biomedical domains including clinical trial metadata, cancer diagnosis/staging, biospecimen characterization, NGS and immuno/cell-based assays, and associated image and generic file records. The model is structured as a general-purpose clinical study and file repository with specific support for sequencing and immuno/cell assays rather than a single specialized paradigm."
+}

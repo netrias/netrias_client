@@ -1,0 +1,305 @@
+{
+  "contents": {
+    "levels": [
+      {
+        "category": "Biospecimens",
+        "evidence_columns": [
+          "Sample.ID",
+          "Type",
+          "Aliquot"
+        ]
+      },
+      {
+        "category": "Participant and demographics",
+        "evidence_columns": [
+          "Participant",
+          "Region.of.Origin",
+          "Country.of.Origin",
+          "Age",
+          "Gender",
+          "Ethnicity",
+          "Height.cm",
+          "Weight.kg",
+          "BMI"
+        ]
+      },
+      {
+        "category": "Assay and experiment metadata",
+        "evidence_columns": [
+          "Experiment",
+          "Channel"
+        ]
+      },
+      {
+        "category": "Family history and exposures",
+        "evidence_columns": [
+          "Smoking.Status",
+          "Cigarettes.per.Day",
+          "Pack.Years.Smoked",
+          "Smoking.History",
+          "Secondhand.Smoke"
+        ]
+      },
+      {
+        "category": "Diagnosis, staging and pathology",
+        "evidence_columns": [
+          "Stage",
+          "mRNA.Expression.Subtype.TCGA",
+          "Dominant.Histological.Subtype"
+        ]
+      },
+      {
+        "category": "Clinical laboratory and molecular test results",
+        "evidence_columns": [
+          "Smoking.Score.WGS",
+          "Smoking.Signature.Fraction.WGS",
+          "Dominant.Signature.WGS.notSmoking.50perc",
+          "Dominant.Signature.Fraction.WGS.notSmoking",
+          "DNP.GG.to.TT.or.CC.to.AA.Count.WGS",
+          "mRNA.stemness.index",
+          "CIMP.status",
+          "Tumor.Purity.byESTIMATE.RNAseq",
+          "TSNet Purity",
+          "ESTIMATEScore",
+          "ESTIMATE ImmuneScore",
+          "ESTIMATE StromalScore",
+          "QC.status",
+          "TP53.mutation",
+          "KRAS.mutation",
+          "STK11.mutation",
+          "EGFR.mutation",
+          "KEAP1.mutation",
+          "RB1.mutation",
+          "BRAF.mutation",
+          "ARAF.mutation",
+          "ERBB2.mutation",
+          "TP53.mutation.status",
+          "KRAS.mutation.status",
+          "STK11.mutation.status",
+          "EGFR.mutation.status",
+          "KEAP1.mutation.status",
+          "RB1.mutation.status",
+          "BRAF.mutation.status",
+          "ARAF.mutation.status",
+          "ERBB2.mutation.status",
+          "Total.Mutation.Count.WGS",
+          "Mutation.Count.ExcludingINDELs.WGS",
+          "Total.DNP.Count.WGS",
+          "Number.somatic.mutations",
+          "ALK.fusion",
+          "ROS1.fusion",
+          "RET.fusion",
+          "Putative.driver.mutation",
+          "Methylation.QC"
+        ]
+      },
+      {
+        "category": "Analysis pipelines",
+        "evidence_columns": [
+          "NMF.consensus",
+          "NMF.cluster.membership",
+          "Mutation.Signature.Activity.W1.COSMIC5",
+          "Mutation.Signature.Activity.W2.COSMIC4",
+          "Mutation.Signature.Activity.W3.COSMIC2"
+        ]
+      }
+    ],
+    "data_types": [
+      {
+        "category": "Generic file records",
+        "evidence_columns": [
+          "Experiment",
+          "Channel"
+        ]
+      },
+      {
+        "category": "Variants and mutations",
+        "evidence_columns": [
+          "Smoking.Score.WGS",
+          "Smoking.Signature.Fraction.WGS",
+          "Dominant.Signature.WGS.notSmoking.50perc",
+          "Dominant.Signature.Fraction.WGS.notSmoking",
+          "DNP.GG.to.TT.or.CC.to.AA.Count.WGS",
+          "TP53.mutation",
+          "KRAS.mutation",
+          "STK11.mutation",
+          "EGFR.mutation",
+          "KEAP1.mutation",
+          "RB1.mutation",
+          "BRAF.mutation",
+          "ARAF.mutation",
+          "ERBB2.mutation",
+          "TP53.mutation.status",
+          "KRAS.mutation.status",
+          "STK11.mutation.status",
+          "EGFR.mutation.status",
+          "KEAP1.mutation.status",
+          "RB1.mutation.status",
+          "BRAF.mutation.status",
+          "ARAF.mutation.status",
+          "ERBB2.mutation.status",
+          "Total.Mutation.Count.WGS",
+          "Mutation.Count.ExcludingINDELs.WGS",
+          "Total.DNP.Count.WGS",
+          "Number.somatic.mutations",
+          "Mutation.Signature.Activity.W1.COSMIC5",
+          "Mutation.Signature.Activity.W2.COSMIC4",
+          "Mutation.Signature.Activity.W3.COSMIC2",
+          "ALK.fusion",
+          "ROS1.fusion",
+          "RET.fusion",
+          "Putative.driver.mutation"
+        ]
+      },
+      {
+        "category": "Transcriptomics",
+        "evidence_columns": [
+          "mRNA.Expression.Subtype.TCGA",
+          "mRNA.stemness.index",
+          "Tumor.Purity.byESTIMATE.RNAseq",
+          "TSNet Purity",
+          "ESTIMATEScore",
+          "ESTIMATE ImmuneScore",
+          "ESTIMATE StromalScore"
+        ]
+      },
+      {
+        "category": "Epigenomics",
+        "evidence_columns": [
+          "CIMP.status",
+          "Methylation.QC"
+        ]
+      }
+    ]
+  },
+  "other": [],
+  "specific_concepts": [
+    {
+      "concept": "C3N.01799",
+      "evidence_columns": [
+        "Sample.ID"
+      ]
+    },
+    {
+      "concept": "C3N-02587",
+      "evidence_columns": [
+        "Participant"
+      ]
+    },
+    {
+      "concept": "TMT channel 126/127N/127C etc",
+      "evidence_columns": [
+        "Channel"
+      ]
+    },
+    {
+      "concept": "Tumor Only IR",
+      "evidence_columns": [
+        "Aliquot"
+      ]
+    },
+    {
+      "concept": "smoker / non-smoker",
+      "evidence_columns": [
+        "Smoking.Status"
+      ]
+    },
+    {
+      "concept": "Pack years smoked",
+      "evidence_columns": [
+        "Pack.Years.Smoked"
+      ]
+    },
+    {
+      "concept": "Signature5: unknown aetiology",
+      "evidence_columns": [
+        "Dominant.Signature.WGS.notSmoking.50perc"
+      ]
+    },
+    {
+      "concept": "DNP GG->TT or CC->AA count (WGS)",
+      "evidence_columns": [
+        "DNP.GG.to.TT.or.CC.to.AA.Count.WGS"
+      ]
+    },
+    {
+      "concept": "NMF consensus cluster (C1..C4)",
+      "evidence_columns": [
+        "NMF.consensus"
+      ]
+    },
+    {
+      "concept": "mRNA Expression Subtype TCGA (Terminal Respiratory Unit, Proximal-proliferative)",
+      "evidence_columns": [
+        "mRNA.Expression.Subtype.TCGA"
+      ]
+    },
+    {
+      "concept": "mRNA stemness index",
+      "evidence_columns": [
+        "mRNA.stemness.index"
+      ]
+    },
+    {
+      "concept": "CIMP+ / CIMP- statuses",
+      "evidence_columns": [
+        "CIMP.status"
+      ]
+    },
+    {
+      "concept": "Tumor purity by ESTIMATE (RNAseq)",
+      "evidence_columns": [
+        "Tumor.Purity.byESTIMATE.RNAseq"
+      ]
+    },
+    {
+      "concept": "ESTIMATE ImmuneScore / StromalScore",
+      "evidence_columns": [
+        "ESTIMATE ImmuneScore",
+        "ESTIMATE StromalScore"
+      ]
+    },
+    {
+      "concept": "TP53 mutation annotations (Missense_Mutation, Nonsense_Mutation)",
+      "evidence_columns": [
+        "TP53.mutation"
+      ]
+    },
+    {
+      "concept": "Mutation presence flags (0/1) for KRAS, EGFR, STK11 etc",
+      "evidence_columns": [
+        "KRAS.mutation.status",
+        "EGFR.mutation.status",
+        "STK11.mutation.status"
+      ]
+    },
+    {
+      "concept": "Total mutation count (WGS)",
+      "evidence_columns": [
+        "Total.Mutation.Count.WGS"
+      ]
+    },
+    {
+      "concept": "Mutation signature activity W1 COSMIC5",
+      "evidence_columns": [
+        "Mutation.Signature.Activity.W1.COSMIC5"
+      ]
+    },
+    {
+      "concept": "ALK-Fusion / ROS1-Fusion / RET-Fusion",
+      "evidence_columns": [
+        "Putative.driver.mutation",
+        "ALK.fusion",
+        "ROS1.fusion",
+        "RET.fusion"
+      ]
+    },
+    {
+      "concept": "Dominant histological subtype (acinar, solid, papillary)",
+      "evidence_columns": [
+        "Dominant.Histological.Subtype"
+      ]
+    }
+  ],
+  "summary": "Each row in this file represents a biospecimen-level record (sample/aliquot) linked to a participant. The file combines participant demographics and exposure fields, pathology/staging descriptors, sequencing-derived mutation and signature measurements, and transcriptomic/epigenomic derived scores. This appears to be a general molecular oncology cohort dataset (not an interventional trial or non-human model) integrating WGS-derived mutation data, RNAseq-derived metrics, and sample/assay metadata."
+}

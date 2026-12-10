@@ -1,0 +1,20 @@
+{
+  "contents": {
+    "levels": [
+      "Study and program",
+      "Participant and demographics",
+      "Biospecimens",
+      "Data files and measurement results"
+    ],
+    "data_types": [
+      "Generic file records"
+    ]
+  },
+  "distinctive_concepts": [
+    "aliquot.analyte_preparation_method_type — process used to make the sample or material ready for analysis (examples: EBV Immortalized Lymphocytes, FFPE DNA, REPLI-g X DNA)",
+    "person.family_name — individual's last/family name (surname)",
+    "person.given_name — individual's first/personal name",
+    "person.role_type — text describing a person's role or assigned function (examples: ABS Coordinator, Account Administrator)"
+  ],
+  "summary": "The model includes core entity nodes for study/program (program, project, study), participants/demographics (person, case, demographic), biospecimens (specimen, portion, aliquot, analyte, slide) and data files (file). It covers biomedical specimen and participant domains with file-level records as the data type. The model is a general-purpose study/file repository schema rather than a specialized interventional, spatial/single-cell, proteomics, or non-human paradigm."
+}

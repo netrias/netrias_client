@@ -1,0 +1,42 @@
+{
+  "contents": {
+    "levels": [
+      "Study and program",
+      "Participant and demographics",
+      "Diagnosis, staging and pathology",
+      "Treatment",
+      "Clinical assessments and follow-up",
+      "Clinical laboratory and molecular test results",
+      "Biospecimens",
+      "Data files and measurement results"
+    ],
+    "data_types": [
+      "Variants and mutations",
+      "Radiology imaging",
+      "Generic file records"
+    ]
+  },
+  "distinctive_concepts": [
+    "dbGaP study accession (Study and program)",
+    "Program Name / Project Name / Study Name and short names (Administrative)",
+    "Person ORCID (Administrative)",
+    "NCBI Taxonomy ID (Demographics)",
+    "Sex at Birth (Demographics)",
+    "Subject Age At Diagnosis (Demographics)",
+    "Subject Race / Subject Reported Ethnicity (Demographics)",
+    "ICD-10-CM Disease Code (Diagnosis)",
+    "ICD-O-3 Morphology Code (Diagnosis,Specimen)",
+    "Disease Progression or Recurrence Indicator and Type (Diagnosis)",
+    "Last Known Disease Status and Tumor Grade (Diagnosis)",
+    "UBERON anatomic site identifiers for Diagnosis/Resection/Progression/Lymph Node/Specimen/Treatment (Diagnosis, Specimen, Treatment)",
+    "Method of Diagnosis (Diagnosis)",
+    "Specimen Tumor or Normal Category; Specimen Type; specimen longest/shortest dimensions (Specimen)",
+    "Days-from temporal specimen/timepoint fields (Specimen)",
+    "HGNC Gene Identifier (Molecular / Variants and mutations)",
+    "DICOM Modality Type (Imaging / Radiology imaging)",
+    "Data file checksum type and checksum value (File / Generic file records)",
+    "Data File Format, Name, Size, Compression Status, and Description (File / Generic file records)",
+    "ECOG and Karnofsky performance scores; Vital Status; Primary Cause of Death (Clinical Observation)"
+  ],
+  "summary": "The model centers on core entity nodes for administrative/study, participant/demographics, diagnosis and pathology, treatment, clinical observations, molecular test results, biospecimens, and file/imaging records. It covers biomedical domains including clinical/oncology diagnosis and staging, biospecimen metadata and timing, molecular (gene identifiers and variant-focused fields), and radiology imaging (DICOM modality) alongside generic file metadata and checksums. This is a general-purpose study and file repository model for human-centered clinical, imaging and molecular datasets rather than a narrowly specialized paradigm."
+}

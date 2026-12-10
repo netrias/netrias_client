@@ -1,0 +1,40 @@
+{
+  "contents": {
+    "levels": [
+      "Study and program",
+      "Participant and demographics",
+      "Diagnosis, staging and pathology",
+      "Treatment",
+      "Clinical assessments and follow-up",
+      "Outcomes and response",
+      "Clinical laboratory and molecular test results",
+      "Biospecimens"
+    ],
+    "data_types": [
+      "Variants and mutations"
+    ]
+  },
+  "distinctive_concepts": [
+    "primary_cancer_condition_profile: abatement (date or estimated date condition resolved/remitted)",
+    "primary_cancer_condition_profile: asserted_date (date existence of condition first asserted)",
+    "primary_cancer_condition_profile: clinical_status (current clinical status of the condition)",
+    "primary_cancer_condition_profile: histology_morphology_behavior (morphologic and behavioral cancer descriptors)",
+    "primary_cancer_condition_profile: stage (clinical stage or grade of a condition)",
+    "radiotherapy_course_summary_profile: actual_number_of_sessions (number of sessions in a radiotherapy course)",
+    "radiotherapy_course_summary_profile: dose_delivered_to_volume (dose delivered to a specified radiotherapy volume)",
+    "radiotherapy_course_summary_profile: modality_and_technique (radiation modality and technique)",
+    "radiotherapy_course_summary_profile: termination_reason (reason for course termination/statusReason)",
+    "cancer_patient_profile: identifier (patient identifier)",
+    "cancer_patient_profile: birth_date (date of birth)",
+    "cancer_patient_profile: birthsex (sex assigned at birth code)",
+    "cancer_patient_profile: deceased (indicator if patient is deceased)",
+    "genomic_variant_profile: component_>_copy-number (copy number for large variants)",
+    "genomic_variant_profile: component_>_cytogenetic-location (chromosomal region address)",
+    "genomic_variant_profile: component_>_sample-allelic-frequency (allele frequency in sample)",
+    "genomic_region_studied_profile: component_>_genomic-ref-seq (genomic reference sequence identifier)",
+    "genomic_region_studied_profile: component_>_ranges-examined (numeric ranges of reference sequence examined)",
+    "human_specimen_profile: collection (specimen collection details)",
+    "human_specimen_profile: collection_>_body_site (anatomical source site of specimen)"
+  ],
+  "summary": "Core entity nodes are patient (cancer_patient_profile), condition/tumor (primary_cancer_condition_profile, secondary_cancer_condition_profile, tumor_profile, tumor_size_profile), treatments and procedures (cancer-related_medication_request_profile, cancer-related_medication_administration_profile, cancer-related_surgical_procedure_profile, radiotherapy_course_summary_profile, radiotherapy_volume_profile), staging and assessments (multiple cancer stage profiles, performance status, comorbidities), specimens and molecular results (human_specimen_profile, genomic_region_studied_profile, genomic_variant_profile, genomics_report_profile, tumor_marker_test_profile). The model spans oncology domains including clinical staging, surgeries, radiotherapy, chemotherapy administrations, biospecimens, and genomic variants/reports. This is a specialized cancer/oncology-focused data model (human subjects) rather than a generic repository or a non-human/single-cell/proteomics-specific paradigm."
+}

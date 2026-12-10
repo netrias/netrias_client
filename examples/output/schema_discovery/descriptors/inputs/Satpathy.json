@@ -1,0 +1,339 @@
+{
+  "contents": {
+    "levels": [
+      {
+        "category": "Biospecimens",
+        "evidence_columns": [
+          "Sample.ID",
+          "Type"
+        ]
+      },
+      {
+        "category": "Participant and demographics",
+        "evidence_columns": [
+          "Participant",
+          "Country.of.Origin",
+          "Age",
+          "Gender",
+          "Ethnicity",
+          "Ethnicity_mod"
+        ]
+      },
+      {
+        "category": "Assay and experiment metadata",
+        "evidence_columns": [
+          "Experiment",
+          "Channel",
+          "QC.status"
+        ]
+      },
+      {
+        "category": "Family history and exposures",
+        "evidence_columns": [
+          "Smoking.History",
+          "Smoking.History_modified",
+          "Cigarettes.per.Day",
+          "Pack.Years.Smoked",
+          "Secondhand.Smoke"
+        ]
+      },
+      {
+        "category": "Diagnosis, staging and pathology",
+        "evidence_columns": [
+          "Stage",
+          "Stage_mod",
+          "Pathology.based.histology.assessment"
+        ]
+      },
+      {
+        "category": "Clinical laboratory and molecular test results",
+        "evidence_columns": [
+          "CIMP.status.meth",
+          "TP53.mutation",
+          "PTEN.mutation",
+          "CDKN2A.mutation",
+          "KMT2D.mutation",
+          "NFE2L2.mutation",
+          "ARID1A.mutation",
+          "CUL3.mutation",
+          "BRCA2.mutation",
+          "KEAP1.mutation",
+          "SUZ12.mutation",
+          "NF1.mutation",
+          "PIK3CA.mutation",
+          "NOTCH1.mutation",
+          "TP53.mutation.status",
+          "PTEN.mutation.status",
+          "CDKN2A.mutation.status",
+          "KMT2D.mutation.status",
+          "NFE2L2.mutation.status",
+          "ARID1A.mutation.status",
+          "CUL3.mutation.status",
+          "BRCA2.mutation.status",
+          "KEAP1.mutation.status",
+          "SUZ12.mutation.status",
+          "NF1.mutation.status",
+          "PIK3CA.mutation.status",
+          "NOTCH1.mutation.status",
+          "CUL3.NFE2L2.KEAP1.mutation.status",
+          "KAT6A.cna.wes",
+          "SOX2.cna.wes",
+          "TP63.cna.wes",
+          "FGFR1.cna.wes",
+          "CDKN2A.cna.wes",
+          "CDKN2A.pathway.alteration",
+          "CDKN2A.pathway.alteration.status",
+          "PIK3CA.pathway.alteration",
+          "PIK3CA.pathway.alteration.status",
+          "FGFR3.TACC3.fusion.rna"
+        ]
+      },
+      {
+        "category": "Data files and measurement results",
+        "evidence_columns": [
+          "TCGA.RNA.cluster",
+          "NMF.subtype",
+          "NMF.subtype.core",
+          "NMF.subtype.membership.score",
+          "CIN.wes",
+          "Smoking.Signature.Fraction.wes",
+          "Smoking.Signature.Count.wes",
+          "Total.Mutation.Count.wes",
+          "Mutation.Count.ExcludingINDELs.wes",
+          "DNP.Count.wes",
+          "DNP.Count.GG.to.TT.or.CC.to.AA.wes",
+          "Smoking.score.wes",
+          "Smoking.Score.Category.wes",
+          "Mutation.Count.Excluding.Silent.wes",
+          "Total.Mutation.Count.per.Mb.wes",
+          "TCGA pan-can immune clustering",
+          "ESTIMATE.StromalScore.rna",
+          "ESTIMATE.ImmuneScore.rna",
+          "ESTIMATE.TumorPurity.rna",
+          "TSNet.Purity.rna",
+          "ImmuneCluster.rna",
+          "xCell.ImmuneScore.rna",
+          "xCell.StromaScore.rna",
+          "xCell.MicroenvironmentScore.rna",
+          "CIBERSORT.AbsoluteScore.rna"
+        ]
+      }
+    ],
+    "data_types": [
+      {
+        "category": "Epigenomics",
+        "evidence_columns": [
+          "CIMP.status.meth"
+        ]
+      },
+      {
+        "category": "Variants and mutations",
+        "evidence_columns": [
+          "TP53.mutation",
+          "PTEN.mutation",
+          "CDKN2A.mutation",
+          "KMT2D.mutation",
+          "NFE2L2.mutation",
+          "ARID1A.mutation",
+          "CUL3.mutation",
+          "BRCA2.mutation",
+          "KEAP1.mutation",
+          "SUZ12.mutation",
+          "NF1.mutation",
+          "PIK3CA.mutation",
+          "NOTCH1.mutation",
+          "TP53.mutation.status",
+          "PTEN.mutation.status",
+          "CDKN2A.mutation.status",
+          "KMT2D.mutation.status",
+          "NFE2L2.mutation.status",
+          "ARID1A.mutation.status",
+          "CUL3.mutation.status",
+          "BRCA2.mutation.status",
+          "KEAP1.mutation.status",
+          "SUZ12.mutation.status",
+          "NF1.mutation.status",
+          "PIK3CA.mutation.status",
+          "NOTCH1.mutation.status",
+          "CUL3.NFE2L2.KEAP1.mutation.status",
+          "CIN.wes",
+          "Smoking.Signature.Fraction.wes",
+          "Smoking.Signature.Count.wes",
+          "Total.Mutation.Count.wes",
+          "Mutation.Count.ExcludingINDELs.wes",
+          "DNP.Count.wes",
+          "DNP.Count.GG.to.TT.or.CC.to.AA.wes",
+          "Smoking.score.wes",
+          "Smoking.Score.Category.wes",
+          "Mutation.Count.Excluding.Silent.wes",
+          "Total.Mutation.Count.per.Mb.wes"
+        ]
+      },
+      {
+        "category": "Copy number and cytogenomics",
+        "evidence_columns": [
+          "KAT6A.cna.wes",
+          "SOX2.cna.wes",
+          "TP63.cna.wes",
+          "FGFR1.cna.wes",
+          "CDKN2A.cna.wes",
+          "CDKN2A.pathway.alteration",
+          "CDKN2A.pathway.alteration.status",
+          "PIK3CA.pathway.alteration",
+          "PIK3CA.pathway.alteration.status"
+        ]
+      },
+      {
+        "category": "Transcriptomics",
+        "evidence_columns": [
+          "FGFR3.TACC3.fusion.rna",
+          "TCGA.RNA.cluster",
+          "NMF.subtype",
+          "NMF.subtype.core",
+          "NMF.subtype.membership.score",
+          "TCGA pan-can immune clustering",
+          "ESTIMATE.StromalScore.rna",
+          "ESTIMATE.ImmuneScore.rna",
+          "ESTIMATE.TumorPurity.rna",
+          "TSNet.Purity.rna",
+          "ImmuneCluster.rna",
+          "xCell.ImmuneScore.rna",
+          "xCell.StromaScore.rna",
+          "xCell.MicroenvironmentScore.rna",
+          "CIBERSORT.AbsoluteScore.rna"
+        ]
+      }
+    ]
+  },
+  "other": [],
+  "specific_concepts": [
+    {
+      "concept": "Sample.ID (per-sample identifier)",
+      "evidence_columns": [
+        "Sample.ID"
+      ]
+    },
+    {
+      "concept": "Participant ID (C3L-00081 style)",
+      "evidence_columns": [
+        "Participant"
+      ]
+    },
+    {
+      "concept": "TMT/label channel (129N, 128C etc)",
+      "evidence_columns": [
+        "Channel"
+      ]
+    },
+    {
+      "concept": "Tumor sample type",
+      "evidence_columns": [
+        "Type"
+      ]
+    },
+    {
+      "concept": "Smoking history categories",
+      "evidence_columns": [
+        "Smoking.History"
+      ]
+    },
+    {
+      "concept": "Pack years smoked",
+      "evidence_columns": [
+        "Pack.Years.Smoked"
+      ]
+    },
+    {
+      "concept": "Pathology histology assessment (SqCC variants)",
+      "evidence_columns": [
+        "Pathology.based.histology.assessment"
+      ]
+    },
+    {
+      "concept": "CIMP-intermediate/high/low methylation status",
+      "evidence_columns": [
+        "CIMP.status.meth"
+      ]
+    },
+    {
+      "concept": "TP53 mutation class (Missense_Mutation, Nonsense_Mutation, Frame_Shift_Del)",
+      "evidence_columns": [
+        "TP53.mutation"
+      ]
+    },
+    {
+      "concept": "Gene-level mutation presence (0/1 status)",
+      "evidence_columns": [
+        "TP53.mutation.status"
+      ]
+    },
+    {
+      "concept": "Gene-level copy number from WES (0.0, 2.0, -2.0)",
+      "evidence_columns": [
+        "KAT6A.cna.wes"
+      ]
+    },
+    {
+      "concept": "CDKN2A pathway alteration (CDKN2A_del, CCND1_amp)",
+      "evidence_columns": [
+        "CDKN2A.pathway.alteration"
+      ]
+    },
+    {
+      "concept": "PIK3CA pathway alteration (PIK3CA_amp, PTEN_del)",
+      "evidence_columns": [
+        "PIK3CA.pathway.alteration"
+      ]
+    },
+    {
+      "concept": "FGFR3-TACC3 RNA fusion (binary)",
+      "evidence_columns": [
+        "FGFR3.TACC3.fusion.rna"
+      ]
+    },
+    {
+      "concept": "NMF-derived tumor subtypes and membership score",
+      "evidence_columns": [
+        "NMF.subtype",
+        "NMF.subtype.membership.score"
+      ]
+    },
+    {
+      "concept": "CIN score from WES",
+      "evidence_columns": [
+        "CIN.wes"
+      ]
+    },
+    {
+      "concept": "Smoking mutational signature fraction and count from WES",
+      "evidence_columns": [
+        "Smoking.Signature.Fraction.wes",
+        "Smoking.Signature.Count.wes"
+      ]
+    },
+    {
+      "concept": "Total mutation counts and mutations per Mb from WES",
+      "evidence_columns": [
+        "Total.Mutation.Count.wes",
+        "Total.Mutation.Count.per.Mb.wes"
+      ]
+    },
+    {
+      "concept": "ESTIMATE stromal/immune scores and tumor purity (RNA)",
+      "evidence_columns": [
+        "ESTIMATE.StromalScore.rna",
+        "ESTIMATE.ImmuneScore.rna",
+        "ESTIMATE.TumorPurity.rna"
+      ]
+    },
+    {
+      "concept": "xCell and CIBERSORT immune/stroma microenvironment scores (RNA)",
+      "evidence_columns": [
+        "xCell.ImmuneScore.rna",
+        "xCell.StromaScore.rna",
+        "CIBERSORT.AbsoluteScore.rna"
+      ]
+    }
+  ],
+  "summary": "Records are at the per-sample (biospecimen) and per-participant grain with linked assay metadata. The file covers participant demographics and exposures, pathology/stage, somatic mutation and copy-number calls from WES, RNA-derived fusion and immune/cluster scores, and derived mutation-signature and mutation-count metrics. This appears to be a general multi-omic tumor cohort dataset (not an interventional clinical trial framework)."
+}

@@ -1,0 +1,26 @@
+Summarize the biomedical data model below for file matching. Use ONLY facts in DATA MODEL; use no external knowledge of named models or repositories.
+
+INPUT SECTIONS
+- CONTENTS: exact `Levels of data` and `Data types` present, with their nodes.
+- DISTINCTIVE CONCEPTS: properties unique to this model (grouped by node, with definitions and examples).
+- NODE DEFINITIONS: what each node represents.
+
+RULES
+1. `contents`: copy the exact `Levels of data` and `Data types` category names listed in CONTENTS. Add or remove nothing.
+2. `distinctive_concepts`: <=20 short, context-qualified phrases summarizing DISTINCTIVE CONCEPTS ([] if none).
+   - Keep node/domain qualifiers so narrow properties are NEVER broadened into generic terms (e.g., keep trial-arm, spatial-channel, or model-organism qualifiers).
+   - KEEP repository, study-accession, consent-group, cross-reference, cloud-URI, and checksum concepts. Drop only clerical fields (staff names, emails, phones, record-creation timestamps).
+3. `summary`: 2-3 plain sentences from CONTENTS, DISTINCTIVE CONCEPTS, and NODE DEFINITIONS stating (a) core entity nodes, (b) biomedical/assay domains, and (c) whether the model targets a specialized paradigm (interventional trials, spatial/single-cell atlases, proteomics, non-human subjects) or a general-purpose study/file repository.
+
+DATA MODEL
+{schema_input}
+
+OUTPUT (JSON only)
+{
+  "contents": {
+    "levels": ["copied from CONTENTS"],
+    "data_types": ["copied from CONTENTS"]
+  },
+  "distinctive_concepts": ["context-qualified phrases"],
+  "summary": "2-3 sentences"
+}

@@ -1,0 +1,35 @@
+{
+  "contents": {
+    "levels": [
+      "Study and program",
+      "Participant and demographics",
+      "Data files and measurement results"
+    ],
+    "data_types": [
+      "Generic file records"
+    ]
+  },
+  "distinctive_concepts": [
+    "participant:age_at_first_cancer_diagnosis (age in days at first cancer diagnosis)",
+    "participant:cancer_diagnosis_disease_morphology (ICD-O-3 codes, pipe-separated list)",
+    "participant:cancer_diagnosis_primary_site (Uberon codes, pipe-separated list)",
+    "participant:participant_case_indicator (case vs non-case flag)",
+    "study:biospecimen_collection (yes/no indicator of biospecimen collection)",
+    "study:dbgap_accession_id (dbGaP study accession identifier)",
+    "study:study_design (text enumerating study design types)",
+    "study:study_beginning_year (year study started)",
+    "study:study_ending_year (year study ended)",
+    "study:enrollment_beginning_year (year enrollment began)",
+    "study:enrollment_ending_year (year enrollment ended)",
+    "data_collection:data_collection_category (surveyed content areas)",
+    "data_collection:data_collection_category_annotation_count (binary indicator if variables assessed)",
+    "data_collection:data_collection_record_id (unique data-collection record identifier)",
+    "file:data_file_access_control (Controlled Access vs Open Access)",
+    "study_personnel:person_role (roles, pipe-separated)",
+    "study_personnel:person_institution (affiliated institution)",
+    "study_personnel:study_personnel_record_id (unique personnel record identifier)",
+    "publication:publication_record_id (unique publication record identifier)",
+    "study_country:study_country_record_id (unique country record identifier)"
+  ],
+  "summary": "The model defines core entity nodes for Study and program, Participant and demographics, and Data files and measurement results, with a single Generic file records data type. Domain coverage centers on cancer-related participant attributes (diagnosis morphology, primary site, age at diagnosis, case indicator), study metadata (design, start/end years, enrollment years, dbGaP accession, biospecimen collection), data-collection questionnaires, personnel and geographic provenance, and file access control. This is a general-purpose study and file repository model with explicit oncology-focused participant fields rather than a specialized non-human, proteomics, or single-cell/spatial-only paradigm."
+}

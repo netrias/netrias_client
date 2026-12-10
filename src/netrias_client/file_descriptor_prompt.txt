@@ -1,0 +1,69 @@
+Describe the biomedical and structural content of this data file for matching against biomedical data models.
+
+FILE PROFILE
+{file_profile}
+
+(Lists file name, column headers, inferred types, and up to 6 independent non-empty sample values per column; values across columns are not from the same row.)
+
+CATEGORIES (use exact names)
+Levels of data:
+- Study and program (studies, projects, personnel, publications, links)
+- Study design and enrollment (arms, cohorts, consent groups, sites)
+- Participant and demographics
+- Family history and exposures (relatives' cancer, smoking, alcohol, exposures)
+- Diagnosis, staging and pathology (disease, stage, grade, tumor features)
+- Treatment (drugs, radiation, surgery, prior therapy)
+- Clinical assessments and follow-up (visits, comorbidities, performance status, exams)
+- Outcomes and response (survival, vital status, treatment response)
+- Clinical trial conduct (ONLY interventional trial mechanics: cycles, protocol visits, adverse events)
+- Clinical laboratory and molecular test results
+- Biospecimens (samples, portions, aliquots, analytes, slides)
+- Model systems (cell lines, xenografts)
+- Assay and experiment metadata (libraries, runs, protocols, antibodies)
+- Analysis pipelines (workflows producing derived data)
+- Data files and measurement results (files, checksums, URIs, measured values)
+- Data management records (releases, versions, cross-references, accessions)
+
+Data types:
+- Sequencing reads and libraries
+- Variants and mutations
+- Copy number and cytogenomics
+- Transcriptomics
+- Epigenomics
+- Proteomics
+- Spatial omics
+- Pathology and microscopy imaging
+- Radiology imaging
+- Immunoassays and cytometry
+- Nanomaterial characterization
+- Clinical and biospecimen documents
+- Generic file records
+
+RULES
+1. EXCLUSIVE ASSIGNMENT: Return column_assignments with every exact input column header as a key, appearing exactly once. Each column object has a single level and a single data_type, never lists. Use null for level when no Level fits and explain it in other_description. Otherwise other_description must be null. Use null for data_type when unsupported.
+2. Identifiers support a Level if headers or values show what they identify (e.g., participant ID, sample ID, dbGaP/phs accession, consent code, file GUID). Bare opaque `id` columns support nothing.
+3. Use ONLY column headers and sample values as evidence (file name may only confirm record grain). Never state what is missing, never combine separate columns into one claim, and ignore Unknown/Not Reported/Not Applicable values.
+4. `specific_concepts`: <=20 specific biomedical, assay, or repository/manifest phrases (include phs/dbGaP accessions, consent codes, cloud URIs, checksums, breeds, grades). Keep exact qualifiers implied by the column.
+5. `summary`: 2-3 plain sentences stating (a) record grain (e.g., per-participant, biospecimen, file manifest), (b) domains covered, and (c) whether it reflects a general study/repository submission or a specialized framework (clinical trial, spatial atlas, non-human model). Quote no headers or values.
+
+EXCLUSIVE ASSIGNMENT DETAILS
+- Select the category describing the column's PRIMARY MEANING, not every category related to its context. A participant identifier remains Participant and demographics even when its header mentions proteomics; a parent sample identifier belongs to Biospecimens. An assay prefix does not change the entity identified.
+- Use Clinical and biospecimen documents only for actual document/report references or records, not as a catch-all for clinical metadata, sample identifiers, sequencing filenames, or sequencing UUIDs.
+- Level choices and other_description are MUTUALLY EXCLUSIVE: a column has either a canonical level with null other_description, or null level with a specific nonempty other_description.
+- A column may have both one level and one data_type because these describe separate dimensions. Neither field may contain multiple categories.
+- Include every supplied column exactly once, without renaming or omitting it. Code will group assignments into category evidence lists; do not output grouped levels, data_types, or other lists yourself.
+- specific_concepts may cite columns already assigned above. Never repeat a header within one concept's evidence_columns list.
+
+OUTPUT (JSON only)
+{
+  "column_assignments": {
+    "exact input column header": {
+      "level": "exact Level name or null",
+      "data_type": "exact Data type name or null",
+      "other_description": null
+    }
+  },
+  "specific_concepts": [{"concept": "short specific phrase", "evidence_columns": ["exact header"]}],
+  "summary": "2-3 sentences"
+}
+The example key represents each actual column header, not a literal key to copy. Use JSON null, not the string "null".

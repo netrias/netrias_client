@@ -1,0 +1,195 @@
+{
+  "contents": {
+    "levels": [
+      {
+        "category": "Participant and demographics",
+        "evidence_columns": [
+          "case_id",
+          "age",
+          "gender",
+          "height",
+          "weight",
+          "bmi",
+          "country_of_origin",
+          "race",
+          "ethnicity",
+          "ethnicity_self_identify"
+        ]
+      },
+      {
+        "category": "Family history and exposures",
+        "evidence_columns": [
+          "smoking_history",
+          "secondhand_smoke_exposure"
+        ]
+      },
+      {
+        "category": "Diagnosis, staging and pathology",
+        "evidence_columns": [
+          "tumor_laterality",
+          "tumor_site_curated",
+          "tumor_site_curation_notes"
+        ]
+      },
+      {
+        "category": "Clinical assessments and follow-up",
+        "evidence_columns": [
+          "follow_up_period",
+          "path_diag_to_last_contact_days",
+          "lost_to_follow_up"
+        ]
+      },
+      {
+        "category": "Outcomes and response",
+        "evidence_columns": [
+          "vital_status",
+          "path_diag_to_death_days",
+          "cause_of_death",
+          "tumor_reoccur_after_treatment",
+          "path_diag_to_tumor_reoccur_days"
+        ]
+      },
+      {
+        "category": "Assay and experiment metadata",
+        "evidence_columns": [
+          "expert_path_review",
+          "expert_path_review_num_segments",
+          "expert_path_review_details"
+        ]
+      },
+      {
+        "category": "Data management records",
+        "evidence_columns": [
+          "excluded_in_downstream_analysis",
+          "exclusion_reason"
+        ]
+      }
+    ],
+    "data_types": []
+  },
+  "other": [],
+  "specific_concepts": [
+    {
+      "concept": "C3L- prefix participant identifiers",
+      "evidence_columns": [
+        "case_id",
+        "expert_path_review_details"
+      ]
+    },
+    {
+      "concept": "Glioblastoma / GBM",
+      "evidence_columns": [
+        "cause_of_death"
+      ]
+    },
+    {
+      "concept": "Frontal Lobe",
+      "evidence_columns": [
+        "tumor_site_curated"
+      ]
+    },
+    {
+      "concept": "Temporal Lobe",
+      "evidence_columns": [
+        "tumor_site_curated"
+      ]
+    },
+    {
+      "concept": "Parietal Lobe",
+      "evidence_columns": [
+        "tumor_site_curated"
+      ]
+    },
+    {
+      "concept": "Lifelong non-smoker: Less than 100 cigarettes smoked in lifetime",
+      "evidence_columns": [
+        "smoking_history"
+      ]
+    },
+    {
+      "concept": "Current smoker: Includes daily and non-daily smokers",
+      "evidence_columns": [
+        "smoking_history"
+      ]
+    },
+    {
+      "concept": "Current reformed smoker within past 15 years",
+      "evidence_columns": [
+        "smoking_history"
+      ]
+    },
+    {
+      "concept": "Right / Left / Bilateral tumor laterality",
+      "evidence_columns": [
+        "tumor_laterality"
+      ]
+    },
+    {
+      "concept": "pathology review notes (low cellularity|high necrosis)",
+      "evidence_columns": [
+        "expert_path_review_details"
+      ]
+    },
+    {
+      "concept": "expert path review PASS/FAIL QC",
+      "evidence_columns": [
+        "expert_path_review"
+      ]
+    },
+    {
+      "concept": "follow_up period in Months",
+      "evidence_columns": [
+        "follow_up_period"
+      ]
+    },
+    {
+      "concept": "vital status (Deceased / Living)",
+      "evidence_columns": [
+        "vital_status"
+      ]
+    },
+    {
+      "concept": "time from path diagnosis to last contact (days)",
+      "evidence_columns": [
+        "path_diag_to_last_contact_days"
+      ]
+    },
+    {
+      "concept": "time from path diagnosis to death (days)",
+      "evidence_columns": [
+        "path_diag_to_death_days"
+      ]
+    },
+    {
+      "concept": "tumor recurrence indicator after treatment (0/1)",
+      "evidence_columns": [
+        "tumor_reoccur_after_treatment"
+      ]
+    },
+    {
+      "concept": "exclusion flag for downstream analyses (True/False)",
+      "evidence_columns": [
+        "excluded_in_downstream_analysis"
+      ]
+    },
+    {
+      "concept": "exclusion reason: High necrosis affecting (phospho)protein expression",
+      "evidence_columns": [
+        "exclusion_reason"
+      ]
+    },
+    {
+      "concept": "self-identified ethnicity entries (Han nationality, Caucasian, Hispanic)",
+      "evidence_columns": [
+        "ethnicity_self_identify"
+      ]
+    },
+    {
+      "concept": "country of origin (China, United States, Russia, Poland, Bulgaria, Phillipines)",
+      "evidence_columns": [
+        "country_of_origin"
+      ]
+    }
+  ],
+  "summary": "Records appear at the per-participant (patient) grain. The file contains participant demographics, exposure history, clinical pathology annotations, follow-up/survival and recurrence outcomes, and pathology review / QC metadata. This looks like a general clinical/observational study dataset (not an interventional trial or non-human model manifest)."
+}

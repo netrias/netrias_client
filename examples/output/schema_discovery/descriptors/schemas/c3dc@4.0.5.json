@@ -1,0 +1,33 @@
+{
+  "contents": {
+    "levels": [
+      "Study and program",
+      "Study design and enrollment",
+      "Participant and demographics",
+      "Diagnosis, staging and pathology",
+      "Treatment",
+      "Outcomes and response",
+      "Clinical laboratory and molecular test results",
+      "Biospecimens",
+      "Data files and measurement results",
+      "Data management records"
+    ],
+    "data_types": [
+      "Variants and mutations",
+      "Generic file records"
+    ]
+  },
+  "distinctive_concepts": [
+    "reference_file.file_category (freeform description of file purpose/type)",
+    "reference_file.reference_file_id (unique identifier for a clinical measure file)",
+    "reference_file.reference_file_url (AWS S3 cloud-URI for the file)",
+    "reference_file.checksum (file checksum for integrity verification)",
+    "genetic_analysis.translocation_partner_chromosome (chromosome name for translocation partner)",
+    "genetic_analysis.translocation_partner_cytoband (cytoband/alphanumeric chromosomal location)",
+    "study.repository (indicates dbGaP as target repository)",
+    "study.study_accession (study accession identifier)",
+    "consent_group.consent_group_id (consent-group identifier linking participants to consent terms)",
+    "synonym.cross_reference (cross-reference mapping between multiple data repositories)"
+  ],
+  "summary": "Core entity nodes include study, consent_group, participant, diagnosis, treatment, treatment_response, survival, genetic_analysis, laboratory_test, sample, reference_file, and synonym. The model covers clinical and genomic assay domains including genetic variant/mutation results, laboratory tests, biospecimens, and reference file metadata. This is a general-purpose human clinical/genomic study and file repository model (dbGaP-targeted) rather than a specialized single-cell, proteomics, or non-human paradigm."
+}
