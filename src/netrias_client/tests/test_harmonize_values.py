@@ -94,15 +94,16 @@ async def test_harmonize_values_preserves_order_and_duplicates(
 
 
 @pytest.mark.parametrize(
-    ("values", "cde", "schema", "version", "message"),
+    ("values", "cde", "schema", "version", "use_cache", "message"),
     [
-        ([], _TARGET_CDE, "gc", EXTERNAL_VERSION_NUMBER, "at least one string"),
-        (["lung", 1], _TARGET_CDE, "gc", EXTERNAL_VERSION_NUMBER, r"values\[1\] must be a string"),
-        (b"lung", _TARGET_CDE, "gc", EXTERNAL_VERSION_NUMBER, "string or a sequence of strings"),
-        ("lung", CDE(cde_key="", cde_id=445, cde_version_id=919), "gc", EXTERNAL_VERSION_NUMBER, "cde_key"),
-        ("lung", CDE(cde_key="tissue_or_organ_of_origin", cde_id=0, cde_version_id=919), "gc", EXTERNAL_VERSION_NUMBER, "cde_id"),
-        ("lung", _TARGET_CDE, " ", EXTERNAL_VERSION_NUMBER, "target_schema"),
-        ("lung", _TARGET_CDE, "gc", "latest", "concrete external data-model version"),
+        ([], _TARGET_CDE, "gc", EXTERNAL_VERSION_NUMBER, True, "at least one string"),
+        (["lung", 1], _TARGET_CDE, "gc", EXTERNAL_VERSION_NUMBER, True, r"values\[1\] must be a string"),
+        (b"lung", _TARGET_CDE, "gc", EXTERNAL_VERSION_NUMBER, True, "string or a sequence of strings"),
+        ("lung", CDE(cde_key="", cde_id=445, cde_version_id=919), "gc", EXTERNAL_VERSION_NUMBER, True, "cde_key"),
+        ("lung", CDE(cde_key="tissue_or_organ_of_origin", cde_id=0, cde_version_id=919), "gc", EXTERNAL_VERSION_NUMBER, True, "cde_id"),
+        ("lung", _TARGET_CDE, " ", EXTERNAL_VERSION_NUMBER, True, "target_schema"),
+        ("lung", _TARGET_CDE, "gc", "latest", True, "concrete external data-model version"),
+        ("lung", _TARGET_CDE, "gc", EXTERNAL_VERSION_NUMBER, "false", "use_cache must be a bool"),
     ],
 )
 def test_harmonize_values_rejects_invalid_input_before_submission(
@@ -112,6 +113,7 @@ def test_harmonize_values_rejects_invalid_input_before_submission(
     cde: CDE,
     schema: str,
     version: str,
+    use_cache: object,
     message: str,
 ) -> None:
     # Given invalid input and a transport that records any request
@@ -121,7 +123,11 @@ def test_harmonize_values_rejects_invalid_input_before_submission(
     # When the caller tries to harmonize the input
     with pytest.raises(HarmonizationInputError, match=message):
         _ = configured_client.harmonize_values(
-            cast(str | Sequence[str], values), target_cde=cde, target_schema=schema, external_version_number=version
+            cast(str | Sequence[str], values),
+            target_cde=cde,
+            target_schema=schema,
+            external_version_number=version,
+            use_cache=cast(bool, use_cache),
         )
 
     # Then validation stops the call before any HTTP request
@@ -134,6 +140,7 @@ def test_harmonize_values_rejects_invalid_input_before_submission(
         (b"value\n", "expected 1 data row"),
         (b"value\nLung\nKidney\n", "expected 1 data row"),
         (b"value\nLung,other\n", "one column"),
+        (b"<!doctype html>\n<html>unavailable</html>\n", "one column named"),
         (b'value\n"unterminated', "invalid CSV"),
     ],
 )
@@ -158,6 +165,12 @@ def test_harmonize_values_rejects_malformed_output(
     ("status_payload", "output_status", "message", "expected_methods"),
     [
         ({"status": "FAILED", "errorMessage": "target unavailable"}, 200, "target unavailable", ["POST", "GET"]),
+        (
+            {"status": "SUCCEEDED", "final_url": "https://mock.netrias:wrong/result.csv"},
+            200,
+            "invalid download URL",
+            ["POST", "GET"],
+        ),
         (
             {"status": "SUCCEEDED", "final_url": "https://mock.netrias/result.csv"},
             403,

@@ -18,7 +18,13 @@ from typing import Final, TypeAlias, cast
 import httpx
 
 from ._errors import HarmonizationInputError, HarmonizationJobError, NetriasAPIUnavailable
-from ._http import build_harmonize_payload, build_harmonize_values_payload, fetch_job_status, submit_harmonize_job
+from ._http import (
+    VALUES_COLUMN_NAME,
+    build_harmonize_payload,
+    build_harmonize_values_payload,
+    fetch_job_status,
+    submit_harmonize_job,
+)
 from ._io import stream_download_to_file
 from ._logging import LOGGER_NAMESPACE
 from ._models import CDE, HarmonizationResult, HarmonizedValuesResult, Settings
@@ -119,7 +125,7 @@ async def harmonize_values_async(
     settings: Settings,
     values: str | Sequence[str],
     target_cde: CDE,
-    target_schema: object,
+    target_schema: str,
     external_version_number: str,
     use_cache: bool,
     logger: logging.Logger,
@@ -128,12 +134,8 @@ async def harmonize_values_async(
 
     batch = _normalize_input_values(values)
     target = _validate_target_cde(target_cde)
-    if not isinstance(target_schema, str) or not target_schema.strip():
-        raise HarmonizationInputError("target_schema must be a non-empty string")
     try:
-        payload = build_harmonize_values_payload(
-            batch, target, target_schema.strip(), external_version_number, use_cache
-        )
+        payload = build_harmonize_values_payload(batch, target, target_schema, external_version_number, use_cache)
     except ValueError as exc:
         raise HarmonizationInputError(str(exc)) from exc
 
@@ -553,8 +555,8 @@ async def _download_harmonized_values(
     try:
         async with httpx.AsyncClient(timeout=httpx.Timeout(timeout)) as client:
             response = await client.get(url)
-    except httpx.TimeoutException as exc:
-        raise HarmonizationJobError(f"harmonized values download timed out (job_id={job_id})") from exc
+    except (httpx.InvalidURL, httpx.UnsupportedProtocol) as exc:
+        raise HarmonizationJobError(f"harmonized values output has an invalid download URL (job_id={job_id})") from exc
     except httpx.HTTPError as exc:
         raise NetriasAPIUnavailable(f"could not download harmonized values (job_id={job_id})") from exc
     if not response.is_success:
@@ -570,8 +572,10 @@ def _parse_harmonized_values(content: bytes, expected_count: int, job_id: str) -
     except (UnicodeDecodeError, csv.Error) as exc:
         raise HarmonizationJobError(f"harmonized values output is invalid CSV (job_id={job_id})") from exc
 
-    if header is None or len(header) != 1 or any(len(row) != 1 for row in rows):
-        raise HarmonizationJobError(f"harmonized values output must have one column (job_id={job_id})")
+    if header != [VALUES_COLUMN_NAME] or any(len(row) != 1 for row in rows):
+        raise HarmonizationJobError(
+            f"harmonized values output must have one column named {VALUES_COLUMN_NAME!r} (job_id={job_id})"
+        )
     if len(rows) != expected_count:
         raise HarmonizationJobError(
             f"harmonized values output expected {expected_count} data rows, got {len(rows)} (job_id={job_id})"
