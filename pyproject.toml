@@ -16,14 +16,16 @@ dependencies = [
     "boto3",
     "openpyxl>=3.1.5",
     # transitive dep pins for security (CVE remediation)
+    "anyio>=4.14.2",  # PYSEC-2026-4024, PYSEC-2026-4025
+    "certifi>=2026.10.18",  # PYSEC-2026-4320
     "jaraco-context>=6.1.0",  # CVE-2026-23949
     "pygments>=2.20.0",  # CVE-2026-4539
     "requests>=2.33.0",  # CVE-2026-25645
     "cryptography>=48.0.1",  # CVE-2026-26007, CVE-2026-34073, CVE-2026-39892
-    "urllib3>=2.7.0",  # CVE-2025-66418, CVE-2025-66471, CVE-2026-21441, CVE-2026-44431, CVE-2026-44432
+    "urllib3>=2.8.0",  # CVE-2025-66418, CVE-2025-66471, CVE-2026-21441, CVE-2026-44431, CVE-2026-44432, PYSEC-2026-4175 through PYSEC-2026-4177
     "idna>=3.15",  # CVE-2026-45409
     "pandas>=2.3.3",
-    "msgpack>=1.2.1",  # GHSA-6v7p-g79w-8964
+    "msgpack>=1.2.3",  # GHSA-6v7p-g79w-8964, CVE-2026-114613
 ]
 license = { file = "LICENSE" }
 classifiers = [
@@ -103,7 +105,12 @@ exclude = [
 ]
 
 [dependency-groups]
+audit = [
+    "pip-audit>=2.7.0; python_version >= '3.11'",
+    "filelock>=4.3.0; python_version >= '3.11'",
+]
 dev = [
+    { include-group = "audit" },
     "pytest>=9.0.3",
     "pytest-asyncio>=0.23",
     "ruff>=0.5.0",
@@ -112,11 +119,12 @@ dev = [
     "ty",
     "python-dotenv>=1.2.2",
     "twine>=5.0",
-    "pip-audit>=2.7.0",
     "pip>=26.2",
-    "msgpack>=1.2.1",
 ]
 
+
+[tool.uv]
+exclude-newer = "7 days"
 
 [tool.ruff]
 unsafe-fixes = false
