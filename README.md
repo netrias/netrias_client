@@ -40,22 +40,15 @@ This section walks through a complete first run using `uv`, a `.env` file, disco
 
 ### 1. Create a project
 
-If you are starting in a brand-new directory, initialize the `uv` project first. `uv add` expects a `pyproject.toml` to already exist.
+Netrias Client requires Python 3.12 or later. To create a project on Python 3.12, run:
 
 ```bash
 mkdir testing_netrias_client
 cd testing_netrias_client
 
-uv init
-uv add netrias_client
-```
-
-For local testing, Python 3.12 is recommended:
-
-```bash
 uv python install 3.12
-uv python pin 3.12
-uv sync
+uv init --python 3.12
+uv add netrias_client
 ```
 
 ### 2. Store your API key
